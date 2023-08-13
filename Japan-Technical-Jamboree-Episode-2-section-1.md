@@ -1,5 +1,7 @@
 # 発表登録
 
+1セッション30分。発表20～25分、質疑応答10～5分が目安です。
+
 | Time (JST) | Title | presenter | Note |
 |---:|:---|:---|:---|
 | 14:00-14:15 | Japan Technical Jamboree Episode 2 開催のご挨拶 | TBD |  |
