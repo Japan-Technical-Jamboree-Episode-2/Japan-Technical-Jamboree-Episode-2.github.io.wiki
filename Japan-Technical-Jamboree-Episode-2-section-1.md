@@ -1,4 +1,20 @@
-# 発表登録
+# Japan Technical Jamboree Episode 2 section 1
+## 日時
+2023年9月29日(金)
+
+## 場所
+
+[Fujitsu Uvance Kawasaki Tower](./site/fujitsu-kawasaki.md) 26F
+
+## 参加費用
+無料
+
+## 事前登録
+不要(予定）
+
+## Agenda
+
+発表登録はこのwikiページに直接記入をお願いいたします
 
 1セッション30分。発表20～25分、質疑応答10～5分が目安です。
 
@@ -11,3 +27,18 @@
 | 15:30-16:00 | 空き |  |  |
 | 16:00-16:30 | 空き |  |  |
 | 16:30-17:00 | 休憩時間/デモ展示タイム | - | 持ち寄ったデモ展示の見学とフリートークのための時間 |
+
+## デモ展示
+
+出展登録はこのwikiページに直接記入をお願いいたします
+
+| Demo Title | abstract |
+|:---|:---|
+| AGL container demo | AGL(Automotive Grade Linux)で開発している車載向けプラットフォームのデモンストレーション |
+| 私物デモ |  |
+
+
+## 世話役
+TBA
+
+
