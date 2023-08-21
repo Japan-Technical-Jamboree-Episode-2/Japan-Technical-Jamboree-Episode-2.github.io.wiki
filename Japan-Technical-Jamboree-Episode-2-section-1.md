@@ -1,10 +1,9 @@
-# Japan Technical Jamboree Episode 2 section 1
 ## 日時
 2023年9月29日(金)
 
 ## 場所
 
-[Fujitsu Uvance Kawasaki Tower](./site/fujitsu-kawasaki.md) 26F
+[Fujitsu Uvance Kawasaki Tower](https://japan-technical-jamboree-episode-2.github.io/hosted-event/site/fujitsu-kawasaki.html) 26F
 
 ## 参加費用
 無料
