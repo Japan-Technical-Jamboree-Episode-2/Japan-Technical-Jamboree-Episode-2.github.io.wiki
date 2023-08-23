@@ -43,7 +43,3 @@ https://connpass.com/event/294257 から登録をお願いします。
 | 私物デモ |  |
 
 
-## 世話役
-TBA
-
-
