@@ -25,7 +25,7 @@ https://connpass.com/event/294257 から登録をお願いします。
 
 | Time (JST) | Title | presenter | Note |
 |---:|:---|:---|:---|
-| 14:00-14:15 | Japan Technical Jamboree Episode 2 開催のご挨拶 | TBD |  |
+| 14:00-14:15 | Japan Technical Jamboree Episode 2 開催のご挨拶 | Asaba |  |
 | 14:15-14:45 | 空き |  |  |
 | 14:45-15:15 | 空き |  |  |
 | 15:15-15:30 | 休憩時間/デモ展示タイム | - | 持ち寄ったデモ展示の見学とフリートークのための時間 |
