@@ -42,6 +42,11 @@ https://connpass.com/event/294257 から登録をお願いします。
 | Demo Title | abstract |
 |:---|:---|
 | AGL container demo | AGL(Automotive Grade Linux)で開発している車載向けプラットフォームのデモンストレーション |
-| 私物デモ |  |
+| Zephyr私物デモ |  |
+| 空き |  |
+| 空き |  |
 
+## 延長戦
+
+[延長戦エントリーはこちら](https://japan-technical-jamboree-episode-2.connpass.com/event/294503/)
 
