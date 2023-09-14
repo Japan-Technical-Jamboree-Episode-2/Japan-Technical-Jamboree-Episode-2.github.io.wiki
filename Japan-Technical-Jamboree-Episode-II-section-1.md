@@ -27,8 +27,8 @@ https://connpass.com/event/294257 から登録をお願いします。
 |---:|:---|:---|:---|
 | 13:00-14:00 | 開場(デモ展示タイム) |  | 持ち寄ったデモ展示の見学とフリートークのための時間 |
 | 14:00-14:10 | Japan Technical Jamboree Episode 2 開催のご挨拶 | Asaba |  |
-| 14:10-14:30 | ZephyrRTOSで遊ぼう！ | 富士通）常田 | 新進気鋭の組み込みOSのZephyrRTOSの紹介をします。 |
-| 14:30-14:55 | 空き |  |  |
+| 14:10-14:30 | Embedded Linux 関係プロジェクト紹介 | AGL: TBA, CIP: Motai | Embedded Linuxに関係するプロジェクトの紹介ショートトークです。[AGL](https://www.automotivelinux.org/), [CIP](https://www.cip-project.org/)を予定しています |
+| 14:30-14:55 | ZephyrRTOSで遊ぼう！ | 富士通）常田 | 新進気鋭の組み込みOSのZephyrRTOSの紹介をします。 |
 | 14:55-15:05 | 休憩時間/デモ展示タイム | - | 持ち寄ったデモ展示の見学とフリートークのための時間 |
 | 15:05-15:30 | 空き |  |  |
 | 15:30-15:55 | Lightning talk |  |  |
