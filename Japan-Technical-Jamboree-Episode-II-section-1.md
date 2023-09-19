@@ -8,13 +8,16 @@
 ## 参加費用
 無料
 
+
 ## 事前登録
 
 必要（現地参加の場合のみ）
 https://connpass.com/event/294257 から登録をお願いします。
 
-配信は [URL](～)から接続をお願いします。
+配信は [URL](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ODVmZjBlM2YtMjA3Yi00N2EzLWI1ZDAtNTAwZTAxOWI1MjZj%40thread.v2/0?context=%7b%22Tid%22%3a%22a19f121d-81e1-4858-a9d8-736e267fd4c7%22%2c%22Oid%22%3a%22c730ae8e-595c-4fb9-b172-45bba119e686%22%7d)から接続をお願いします。
 
+
+![jamboree_20230928](https://github.com/Japan-Technical-Jamboree-Episode-2/Japan-Technical-Jamboree-Episode-2.github.io/assets/458281/03800cf8-1137-4018-99eb-1d3046abec92)
 
 
 ## Agenda
