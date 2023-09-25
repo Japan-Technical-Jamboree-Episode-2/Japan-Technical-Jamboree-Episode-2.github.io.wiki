@@ -33,7 +33,8 @@ https://connpass.com/event/294257 から登録をお願いします。
 | 14:10-14:30 | Embedded Linux 関係プロジェクト紹介 | AGL: TBA, CIP: Yoshi | Embedded Linuxに関係するプロジェクトの紹介ショートトークです。[AGL](https://www.automotivelinux.org/), [CIP](https://www.cip-project.org/)を予定しています |
 | 14:30-14:55 | ZephyrRTOSで遊ぼう！ | 富士通）常田 | 新進気鋭の組み込みOSのZephyrRTOSの紹介をします。 |
 | 14:55-15:05 | 休憩時間/デモ展示タイム | - | 持ち寄ったデモ展示の見学とフリートークのための時間 |
-| 15:05-15:30 | 空き |  |  |
+| 15:05-15:20 | Open Source Summit EU 2023参加しました報告 | Renesas)伊藤 | 23/9/19-21開催のOSS-EUで見かけたこと・聞きかじったことを報告します  |
+| 15:20-15:30 | 空き時間 | - |  |
 | 15:30-15:55 | Lightning talk |  | 当日会場で発表者を募集します。5分~10分くらいの話題を時間ある限り |
 | 15:55-16:00 | 休憩時間 | - |  |
 | 16:00-18:00 | reserved |  |  |
