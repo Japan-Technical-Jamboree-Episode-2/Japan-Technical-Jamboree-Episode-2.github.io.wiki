@@ -28,16 +28,18 @@ https://connpass.com/event/294257 から登録をお願いします。
 
 | Time (JST) | Title | presenter | Note |
 |---:|:---|:---|:---|
-| 13:00-14:00 | 開場(デモ展示タイム) |  | 持ち寄ったデモ展示の見学とフリートークのための時間 |
-| 14:00-14:10 | Japan Technical Jamboree Episode 2 開催のご挨拶 | Asaba |  |
-| 14:10-14:30 | Embedded Linux 関係プロジェクト紹介 | AGL: TBA, CIP: Yoshi | Embedded Linuxに関係するプロジェクトの紹介ショートトークです。[AGL](https://www.automotivelinux.org/), [CIP](https://www.cip-project.org/)を予定しています |
-| 14:30-14:55 | ZephyrRTOSで遊ぼう！ | 富士通）常田 | 新進気鋭の組み込みOSのZephyrRTOSの紹介をします。 |
-| 14:55-15:05 | 休憩時間/デモ展示タイム | - | 持ち寄ったデモ展示の見学とフリートークのための時間 |
-| 15:05-15:20 | Open Source Summit EU 2023参加しました報告 | Renesas)伊藤 | 23/9/19-21開催のOSS-EUで見かけたこと・聞きかじったことを報告します（15分ほど予定しています。他に参加された方からの補足コメントも是非お願いします）  |
-| 15:20-15:30 | 空き時間 | - |  |
-| 15:30-15:55 | Lightning talk | 井田さん(オンライン)、(募集中) | 当日会場でも発表者を募集します。5分~10分くらいの話題を時間ある限り |
-| 15:55-16:00 | 休憩時間 | - |  |
-| 16:00-18:00 | reserved |  |  |
+| 13:00-14:00 | 開場 (デモ展示タイム) |  | 持ち寄ったデモ展示の見学とフリートークのための時間 |
+| 14:00-14:10 | Japan Technical Jamboree Episode II 開催のご挨拶 | 浅羽 鉄平 |  |
+| 14:10-14:20 | Automotive Grade Linuxの紹介 | TBA | https://www.automotivelinux.org/ |
+| 14:20-14:30 | Civil Infrastructure Platfomの紹介 | Yoshi | https://www.cip-project.org/ |
+| 14:30-14:40 | OpenChainの紹介 | 加藤 慎介 | https://www.openchainproject.org/ |
+| 14:40-14:50 | 休憩時間/デモ展示タイム | - | 持ち寄ったデモ展示の見学とフリートークのための時間 |
+| 14:50-15:15 | ZephyrRTOSで遊ぼう！ | 富士通）常田 | 新進気鋭の組み込みOSのZephyrRTOSの紹介をします。 |
+| 15:15-15:30 | Open Source Summit EU 2023参加しました報告 | Renesas)伊藤 | 23/9/19-21開催のOSS-EUで見かけたこと・聞きかじったことを報告します（15分ほど予定しています。他に参加された方からの補足コメントも是非お願いします）  |
+| 15:30-16:00 | Lightning talk | 井田さん (オンライン)、(募集中) | 当日会場でも発表者を募集します。5分~10分くらいの話題を時間ある限り |
+| 16:00-16:20 | みんなで作ろうジャンボリー (今後の開催方法などについてみなさんでディスカッションしましょう) | 浅羽 鉄平 |  |
+| 16:20-16:30 | 休憩時間 | - |  |
+| 16:30-18:00 | reserved |  |  |
 
 ## デモ展示
 
