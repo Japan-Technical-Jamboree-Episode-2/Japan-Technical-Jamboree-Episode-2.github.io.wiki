@@ -30,7 +30,7 @@ https://connpass.com/event/294257 から登録をお願いします。
 |---:|:---|:---|:---|
 | 13:00-14:00 | 開場 (デモ展示タイム) |  | 持ち寄ったデモ展示の見学とフリートークのための時間 |
 | 14:00-14:10 | Japan Technical Jamboree Episode II 開催のご挨拶 | 浅羽 鉄平 |  |
-| 14:10-14:20 | Automotive Grade Linuxの紹介 | Dr.Y (An AGL JP Member) | https://www.automotivelinux.org/ |
+| 14:10-14:20 | Automotive Grade Linuxの紹介 | Dr.Y<br>(An AGL JP Member) | https://www.automotivelinux.org/ |
 | 14:20-14:30 | Civil Infrastructure Platfomの紹介 | Yoshi | https://www.cip-project.org/ |
 | 14:30-14:40 | OpenChainの紹介 | 加藤 慎介 | https://www.openchainproject.org/ |
 | 14:40-15:00 | Open Source Summit EU 2023参加しました報告 | Renesas)伊藤 | 23/9/19-21開催のOSS-EUで見かけたこと・聞きかじったことを報告します（15分ほど予定してい
