@@ -33,10 +33,9 @@ https://connpass.com/event/294257 から登録をお願いします。
 | 14:10-14:20 | Automotive Grade Linuxの紹介 | Dr.Y<br>(An AGL JP Member) | https://www.automotivelinux.org/ |
 | 14:20-14:30 | Civil Infrastructure Platfomの紹介 | Yoshi | https://www.cip-project.org/ |
 | 14:30-14:40 | OpenChainの紹介 | 加藤 慎介 | https://www.openchainproject.org/ |
-| 14:40-15:00 | Open Source Summit EU 2023参加しました報告 | Renesas)伊藤 | 23/9/19-21開催のOSS-EUで見かけたこと・聞きかじったことを報告します（15分ほど予定してい
+| 14:40-15:00 | Open Source Summit EU 2023参加しました報告 | Renesas)伊藤 | 23/9/19-21開催のOSS-EUで見かけたこと・聞きかじったことを報告します（15分ほど予定しています。他に参加された方からの補足コメントも是非お願いします）  |
 | 15:00-15:10 | 休憩時間/デモ展示タイム | - | 持ち寄ったデモ展示の見学とフリートークのための時間 |
 | 15:10-15:40 | ZephyrRTOSで遊ぼう！ | 富士通）常田 | 新進気鋭の組み込みOSのZephyrRTOSの紹介をします。 |
-ます。他に参加された方からの補足コメントも是非お願いします）  |
 | 15:40-16:10 | Lightning talk | 井田さん (オンライン)<br>(★追加募集中) | 当日会場でも発表者を募集します。5分~10分くらいの話題を時間ある限り |
 | 16:10-16:30 | みんなで作ろうジャンボリー | 浅羽 鉄平 | 今後の開催方法などについてみなさんでディスカッションしましょう |
 | 16:30-17:00 | デモ展示タイム | - |  |
