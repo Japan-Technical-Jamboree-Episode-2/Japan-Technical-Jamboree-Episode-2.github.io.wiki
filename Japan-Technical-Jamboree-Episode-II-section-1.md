@@ -47,7 +47,7 @@ https://connpass.com/event/294257 から登録をお願いします。
 | Demo Title | abstract |
 |:---|:---|
 | AGL container demo | AGL(Automotive Grade Linux)で開発している車載向けプラットフォームのデモンストレーション |
-| Zephyr私物デモ |  |
+| Zephyr私物デモ | 実際にコミットしたドライバの作成に利用した自作のRaspberry Pi Pico開発ボードの展示 |
 | RTOSを使った電光掲示デモ | RTOSとマトリクスLEDパネルを使った電光掲示のデモ２機種＋１ |
 | 空き |  |
 
