@@ -3,7 +3,7 @@
 
 ## 場所
 
-[Fujitsu Uvance Kawasaki Tower](https://japan-technical-jamboree-episode-2.github.io/hosted-event/site/fujitsu-kawasaki.html) 26F
+[JR川崎タワー (Fujitsu Uvance Kawasaki Tower)](https://japan-technical-jamboree-episode-2.github.io/hosted-event/site/fujitsu-kawasaki.html) 26F
 
 ## 参加費用
 無料
