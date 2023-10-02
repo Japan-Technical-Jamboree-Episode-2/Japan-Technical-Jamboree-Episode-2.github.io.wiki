@@ -35,7 +35,7 @@ https://connpass.com/event/294257 から登録をお願いします。
 | 14:30-14:40 | OpenChainの紹介 | 加藤 慎介 | https://www.openchainproject.org/ |
 | 14:40-15:00 | Open Source Summit EU 2023参加しました報告 | Renesas)伊藤 | 23/9/19-21開催のOSS-EUで見かけたこと・聞きかじったことを報告します（15分ほど予定しています。他に参加された方からの補足コメントも是非お願いします）  |
 | 15:00-15:10 | 休憩時間/デモ展示タイム | - | 持ち寄ったデモ展示の見学とフリートークのための時間 |
-| 15:10-15:40 | ZephyrRTOSで遊ぼう！ | 富士通）常田 | 新進気鋭の組み込みOSのZephyrRTOSの紹介をします。 |
+| 15:10-15:40 | ZephyrRTOSで遊ぼう！ | 富士通）常田 | 新進気鋭の組み込みOSのZephyrRTOSの紹介をします。 https://youtu.be/or5U4CiiAVo|
 | 15:40-16:10 | FPGAマガジンの紹介鼎談 | 井田さん/鈴木さん/永井さん | Interface誌特別付録として復刊したFPGAマガジンを紹介します |
 | 16:10-16:30 | Lightning talk | (★募集中) <br> [upstream/downstream development & the tool](https://github.com/hidenorly/RubyGitUtil) (山地) | 当日会場で発表者を募集します。5分~10分くらいの話題を時間ある限り |
 | 16:30-16:40 | 休憩時間/デモ展示タイム | - | 持ち寄ったデモ展示の見学とフリートークのための時間 |
