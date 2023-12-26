@@ -18,7 +18,7 @@
 
 配信は [URL](???)から接続をお願いします。
 
-![jamboree_20230928](https://github.com/Japan-Technical-Jamboree-Episode-2/Japan-Technical-Jamboree-Episode-2.github.io/assets/458281/ca9b4ced-962c-45a4-bea5-3144df8c5508)
+![jamboree_20230928](???)
 
 ## Agenda
 
