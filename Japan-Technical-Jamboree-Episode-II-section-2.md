@@ -60,3 +60,7 @@
 
 [延長戦エントリーはこちら](https://japan-technical-jamboree-episode-2.connpass.com/event/305812/)
 
+## イベントの紹介
+
+[Japan Technical Jamboree Episode II](https://japan-technical-jamboree-episode-2.github.io/)
+
