@@ -12,13 +12,17 @@
 ## 事前登録
 
 必要（現地参加の場合のみ）
+
 [https://japan-technical-jamboree-episode-2.connpass.com/event/305810](https://japan-technical-jamboree-episode-2.connpass.com/event/305810) から登録をお願いします。
 
 ## 配信
 
-配信は [URL準備中](???)から接続をお願いします。
+![配信QR](https://github.com/Japan-Technical-Jamboree-Episode-2/Japan-Technical-Jamboree-Episode-2.github.io/assets/458281/538d2d42-3bcc-46c9-b719-382b678fd970)
 
-![URL用QRコード準備中](???)
+配信は以下URLから接続をお願いします。
+
+[https://teams.microsoft.com/l/meetup-join/19:meeting_ZjdkYTM5MjctNGQ5Zi00YTZhLTk4YzctZ[…]%22,%22Oid%22:%22c730ae8e-595c-4fb9-b172-45bba119e686%22%7D](https://teams.microsoft.com/l/meetup-join/19:meeting_ZjdkYTM5MjctNGQ5Zi00YTZhLTk4YzctZWUzNWRmMWYyYzIz@thread.v2/0?context=%7B%22Tid%22:%22a19f121d-81e1-4858-a9d8-736e267fd4c7%22,%22Oid%22:%22c730ae8e-595c-4fb9-b172-45bba119e686%22%7D)
+
 
 ## Agenda
 
