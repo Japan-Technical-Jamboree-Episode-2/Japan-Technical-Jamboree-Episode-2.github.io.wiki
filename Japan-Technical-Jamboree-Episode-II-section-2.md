@@ -60,7 +60,7 @@
 |:---|:---|
 | 空き |  |
 
-## 延長戦
+## 懇親会
 
 [延長戦エントリーはこちら](https://japan-technical-jamboree-episode-2.connpass.com/event/305812/)
 
