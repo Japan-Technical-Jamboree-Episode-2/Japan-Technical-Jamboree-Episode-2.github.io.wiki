@@ -1,21 +1,21 @@
-## 日時
+## 日時/Date
 2024年3月8日(金)
 
-## 場所
+## 場所/Location
 
 [JR川崎タワー (Fujitsu Uvance Kawasaki Tower)](https://japan-technical-jamboree-episode-2.github.io/hosted-event/site/fujitsu-kawasaki.html) 26F
 
-## 参加費用
+## 参加費用/Attendee fee
 無料
 
 
-## 事前登録
+## 事前登録/Registration
 
-必要（現地参加の場合のみ）
+必要（現地参加の場合のみ）/Needed if you atttend in physical
 
 [https://japan-technical-jamboree-episode-2.connpass.com/event/305810](https://japan-technical-jamboree-episode-2.connpass.com/event/305810) から登録をお願いします。
 
-## 配信
+## 配信/Web
 
 ![配信QR](https://github.com/Japan-Technical-Jamboree-Episode-2/Japan-Technical-Jamboree-Episode-2.github.io/assets/458281/538d2d42-3bcc-46c9-b719-382b678fd970)
 
@@ -37,22 +37,13 @@
 | 10:15-11:30 | Status of Embedded Linux |  | Tim Bird | |
 | 11:30-13:00 | Lunch break | お昼休憩 | - |  |
 | 13:00-14:00 | Break and Demonstrations | 休憩時間/デモ展示タイム |  | 持ち寄ったデモ展示の見学とフリートークのための時間 |
-| 14:00-14:10 |  |  |  | |
-| 14:10-14:20 |  |  |  | |
-| 14:20-14:30 |  |  |  | |
-| 14:30-14:40 |  |  |  | |
-| 14:40-15:00 |  |  |  | |
+| 14:00-14:30 |  |  |  | |
+| 14:30-15:00 |  |  |  | |
 | 15:00-15:10 | Break and Demonstrations  | 休憩時間/デモ展示タイム |  | 持ち寄ったデモ展示の見学とフリートークのための時間 |
-| 15:10-15:40 |  |  |  | |
-| 15:40-15:50 |  |  |  | |
-| 15:50-16:00 |  |  |  | |
-| 16:00-16:10 |  |  |  | |
-| 16:10-16:20 |  |  |  | |
-| 16:30-16:40 |  |  |  | |
-| 16:40-17:00 |  |  |  | |
+| 15:10-17:00 |  |  |  | |
 | 17:00-17:30 |  |  |  | |
 
-## デモ展示
+## デモ展示/ Demo Showcase
 
 出展登録はこのwikiページに直接記入をお願いいたします
 
@@ -60,9 +51,9 @@
 |:---|:---|
 | 空き |  |
 
-## 懇親会
+## 懇親会/Dinner
 
-[延長戦エントリーはこちら](https://japan-technical-jamboree-episode-2.connpass.com/event/305812/)
+[懇親会エントリーはこちら](https://japan-technical-jamboree-episode-2.connpass.com/event/305812/)
 
 ## イベントの紹介
 
