@@ -1,12 +1,12 @@
 ## 日時/Date
-2024年3月8日(金)
+2024/3/8 (金/Fri)
 
 ## 場所/Location
 
 [JR川崎タワー (Fujitsu Uvance Kawasaki Tower)](https://japan-technical-jamboree-episode-2.github.io/hosted-event/site/fujitsu-kawasaki.html) 26F
 
 ## 参加費用/Attendee fee
-無料
+Free/無料
 
 
 ## 事前登録/Registration
