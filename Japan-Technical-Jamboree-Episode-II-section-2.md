@@ -37,7 +37,7 @@ Free/無料
 | 10:15-11:30 | Status of Embedded Linux |  | Tim Bird | |
 | 11:30-13:00 | Lunch break | お昼休憩 | - |  |
 | 13:00-14:00 | Break and Demonstrations | 休憩時間/デモ展示タイム |  | 持ち寄ったデモ展示の見学とフリートークのための時間 |
-| 14:00-14:30 |  |  |  | |
+| 14:00-14:30 | Introduction of SapientML, an AutoML open source project from LF AI&Data  | LF AI&Dataの自動機械学習OSS SapientMLの紹介 | Taisei Kakibuchi/垣淵 太成 | |
 | 14:30-15:00 |  |  |  | |
 | 15:00-15:10 | Break and Demonstrations  | 休憩時間/デモ展示タイム |  | 持ち寄ったデモ展示の見学とフリートークのための時間 |
 | 15:10-17:00 |  |  |  | |
