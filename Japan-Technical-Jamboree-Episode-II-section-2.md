@@ -50,6 +50,7 @@ Free/無料
 
 | Demo Title | abstract |
 |:---|:---|
+| R-Car S4 Whitebox SDK demo |  |
 | 空き |  |
 
 ## 懇親会/Dinner
