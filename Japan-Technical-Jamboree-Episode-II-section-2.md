@@ -40,7 +40,7 @@ Free/無料
 | 14:00-14:30 | Introduction of SapientML, an AutoML open source project from LF AI&Data  | LF AI&Dataの自動機械学習OSS SapientMLの紹介 | Taisei Kakibuchi/垣渕 太成 | |
 | 14:30-15:00 | Harnessing OSS Tools to Streamline Update Change Impact Analysis for Cloud Native App | OSSツールを活用したクラウドネイティブアプリのアップデート影響分析 | Noboru Iwamatsu/岩松 昇,  Daiki Mizokami/溝上 大輝 | |
 | 15:00-15:10 | Break and Demonstrations  | 休憩時間/デモ展示タイム |  | 持ち寄ったデモ展示の見学とフリートークのための時間 |
-| 15:10-15:40 | Introduction to R-Car S4 Starter Kit and R-Car S4 Whitebox SDK | R-Car S4 Starter KitとR-Car S4 Whitebox SDKの紹介 | Ayumi Nakamichi/中道 安祐未 |OSS-Jの発表と同じです&br()・SK 10分&br()・WB 10分&br()・デモ 5分&br()・Q/A 5分 |
+| 15:10-15:40 | Introduction to R-Car S4 Starter Kit and R-Car S4 Whitebox SDK | R-Car S4 Starter KitとR-Car S4 Whitebox SDKの紹介 | Ayumi Nakamichi/中道 安祐未 |OSS-Jの発表と同じです　・SK 10分　・WB 10分　・デモ 5分　・Q/A 5分 |
 | 15:40-16:00 | TBD | (あとでタイトル書きます) | Hirotaka Motai/茂田井 寛隆 | |
 | 16:00-17:00 |  |  |  | |
 | 17:00-17:30 |  |  |  | |
