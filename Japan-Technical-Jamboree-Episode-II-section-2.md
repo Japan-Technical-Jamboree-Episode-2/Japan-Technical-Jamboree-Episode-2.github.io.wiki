@@ -42,8 +42,8 @@ Free/無料
 | 15:00-15:10 | Break and Demonstrations  | 休憩時間/デモ展示タイム |  | 持ち寄ったデモ展示の見学とフリートークのための時間 |
 | 15:10-15:40 | Introduction to R-Car S4 Starter Kit and R-Car S4 Whitebox SDK | R-Car S4 Starter KitとR-Car S4 Whitebox SDKの紹介 | Ayumi Nakamichi/中道 安祐未 | Open Source Summit Japanの講演と同内容を予定　・Starter Kit 10分　・Whitebox SDK 10分　・デモ 5分　・Q/A 5分 |
 | 15:40-16:00 | TBD | (あとでタイトル書きます) | Hirotaka Motai/茂田井 寛隆 | |
-| 16:00-17:00 |  |  |  | |
-| 17:00-17:30 |  |  |  | |
+| 16:00-16:15 | KiCad 8 arrived! (maybe)| KiCad8 リリース! (多分) | TOKITA Hiroshi/常田 裕士 | LTレベルでKiCad8の紹介を予定 (枠/時間調整変更可) |
+| 16:15-17:30 |  |  |  | |
 
 ## デモ展示/ Demo Showcase
 
