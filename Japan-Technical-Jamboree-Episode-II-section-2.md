@@ -45,7 +45,7 @@ Free/無料
 | 16:00-16:15 | KiCad 8 arrived! (maybe)| KiCad8 リリース! (多分) | TOKITA Hiroshi/常田 裕士 | LTレベルでKiCad8の紹介を予定 (枠/時間調整変更可) |
 | 16:15-16:35 | Wrote an OSS license explanation article! | OSSライセンス解説記事を執筆しました!（仮） | Shinji Matsunaga/松永 慎司 | |
 | 16:35-16:55 | TBD | TBD | Shunsuke Mie/弥栄　俊介 | |
-| 17:00-17:30 |  |  |  | |
+| 16:55-17:30 |  |  |  | |
 
 ## デモ展示/ Demo Showcase
 
