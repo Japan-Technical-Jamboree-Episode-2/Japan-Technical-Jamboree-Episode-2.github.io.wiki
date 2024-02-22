@@ -53,7 +53,7 @@ Free/無料
 
 | Demo Title | abstract |
 |:---|:---|
-| R-Car S4 Whitebox SDK demo |  |
+| R-Car S4 Whitebox SDK demo | R-Car H3とRH850のFOTA |
 | 空き |  |
 
 ## 懇親会/Dinner
