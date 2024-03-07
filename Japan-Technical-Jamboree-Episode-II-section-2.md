@@ -8,7 +8,6 @@
 ## 参加費用/Attendee fee
 Free/無料
 
-
 ## 事前登録/Registration
 
 必要（現地参加の場合のみ）/Needed if you atttend in physical
@@ -64,3 +63,4 @@ Free/無料
 
 [Japan Technical Jamboree Episode II](https://japan-technical-jamboree-episode-2.github.io/)
 
+![IMG_5552](https://github.com/Japan-Technical-Jamboree-Episode-2/Japan-Technical-Jamboree-Episode-2.github.io/assets/458281/f9c89845-b3e7-43c5-959e-d3f34cdc17c3)
