@@ -14,6 +14,34 @@ Free/無料
 
 [https://japan-technical-jamboree-episode-2.connpass.com/event/305810](https://japan-technical-jamboree-episode-2.connpass.com/event/305810) から登録をお願いします。
 
+## 現地入場方法ご案内
+
+9:30～10:00、13:30～14:00の時間は川崎タワー 2F のエントランスにスタッフが待機していますので、 お声がけください。会場までご案内いたします。 
+(AGLの帽子を被っています。目印にしてください。）
+![IMG_5552](https://github.com/Japan-Technical-Jamboree-Episode-2/Japan-Technical-Jamboree-Episode-2.github.io/assets/458281/f9c89845-b3e7-43c5-959e-d3f34cdc17c3)
+
+14:30以降は 090-2636-7135 (守屋) までご連絡ください。エントランスまで迎えに上がります。
+
+入館に際しまして、入館証のカードをお渡しします。
+恐縮ながら、以下の点につきましてご協力いただけますようお願い申し上げます。
+
+1. 必要な場所以外に入室しないでください
+2. 必要な情報以外の閲覧、アクセスしないでください
+3. カード紛失時は速やかにスタッフにご連絡をお願いします
+4. カードは常に見えやすい位置に着用してください
+5. カードの第三者への貸出はしないでください
+6. カード返却の為、お帰りの際はお近くのスタッフへお声がけ下さい
+
+
+本イベントの様子の撮影を実施させていただきます。
+本イベントにおいて撮影された撮影物は、広報のために使用、および各種広告媒体へ掲載する場合がございます。
+
+---
+
+ご登録いただきました個人情報はイベント運営以外の用途には使用いたしません。
+
+---
+
 ## 配信/Web
 
 ![配信QR](https://github.com/Japan-Technical-Jamboree-Episode-2/Japan-Technical-Jamboree-Episode-2.github.io/assets/458281/538d2d42-3bcc-46c9-b719-382b678fd970)
@@ -63,4 +91,4 @@ Free/無料
 
 [Japan Technical Jamboree Episode II](https://japan-technical-jamboree-episode-2.github.io/)
 
-![IMG_5552](https://github.com/Japan-Technical-Jamboree-Episode-2/Japan-Technical-Jamboree-Episode-2.github.io/assets/458281/f9c89845-b3e7-43c5-959e-d3f34cdc17c3)
+
