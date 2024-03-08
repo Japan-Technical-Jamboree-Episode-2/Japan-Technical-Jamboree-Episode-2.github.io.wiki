@@ -71,7 +71,7 @@ Free/無料
 | 15:40-16:00 | Linux Kernel LTS Study Group are now open! | Linux Kernel LTS 勉強会はじめます | Hirotaka Motai/茂田井 寛隆 | |
 | 16:00-16:15 | KiCad 8 arrived! (maybe)| KiCad8 リリース! (多分) | TOKITA Hiroshi/常田 裕士 | LTレベルでKiCad8の紹介を予定 (枠/時間調整変更可) |
 | 16:15-16:35 | Wrote an OSS license explanation article! | OSSライセンス解説記事を執筆しました! | Shinji Matsunaga/松永 慎司 | |
-| 16:35-16:55 | TBD | TBD | Shunsuke Mie/弥栄　俊介 | |
+| 16:35-16:55 | QemuEPC: Design and Implementation | QemuEPC の設計と実装 | Shunsuke Mie/弥栄　俊介 | |
 | 16:55-17:30 | BoF: Linux Kernel LTS |  | Teppei Asaba, Fujitsu | |
 
 ## デモ展示/ Demo Showcase
