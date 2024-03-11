@@ -18,7 +18,8 @@ Free/無料
 
 9:30～10:00、13:30～14:00の時間は川崎タワー 2F のエントランスにスタッフが待機していますので、 お声がけください。会場までご案内いたします。 
 (AGLの帽子を被っています。目印にしてください。）
-![IMG_5552](https://github.com/Japan-Technical-Jamboree-Episode-2/Japan-Technical-Jamboree-Episode-2.github.io/assets/458281/f9c89845-b3e7-43c5-959e-d3f34cdc17c3)
+
+<img src="https://github.com/Japan-Technical-Jamboree-Episode-2/Japan-Technical-Jamboree-Episode-2.github.io/assets/458281/f9c89845-b3e7-43c5-959e-d3f34cdc17c3" width="25%" />
 
 14:30以降は 090-2636-7135 (守屋) までご連絡ください。エントランスまで迎えに上がります。
 
@@ -44,11 +45,11 @@ Free/無料
 
 ## 配信/Web
 
-![配信QR](https://github.com/Japan-Technical-Jamboree-Episode-2/Japan-Technical-Jamboree-Episode-2.github.io/assets/458281/538d2d42-3bcc-46c9-b719-382b678fd970)
-
 配信は以下URLから接続をお願いします。
 
-[https://teams.microsoft.com/l/meetup-join/19:meeting_ZjdkYTM5MjctNGQ5Zi00YTZhLTk4YzctZ[…]%22,%22Oid%22:%22c730ae8e-595c-4fb9-b172-45bba119e686%22%7D](https://teams.microsoft.com/l/meetup-join/19:meeting_ZjdkYTM5MjctNGQ5Zi00YTZhLTk4YzctZWUzNWRmMWYyYzIz@thread.v2/0?context=%7B%22Tid%22:%22a19f121d-81e1-4858-a9d8-736e267fd4c7%22,%22Oid%22:%22c730ae8e-595c-4fb9-b172-45bba119e686%22%7D)
+<img src="https://github.com/Japan-Technical-Jamboree-Episode-2/Japan-Technical-Jamboree-Episode-2.github.io/assets/458281/538d2d42-3bcc-46c9-b719-382b678fd970" width="10%" />
+
+[https://bit.ly/4aV0CzH​](https://teams.microsoft.com/l/meetup-join/19:meeting_ZjdkYTM5MjctNGQ5Zi00YTZhLTk4YzctZWUzNWRmMWYyYzIz@thread.v2/0?context=%7B%22Tid%22:%22a19f121d-81e1-4858-a9d8-736e267fd4c7%22,%22Oid%22:%22c730ae8e-595c-4fb9-b172-45bba119e686%22%7D)
 
 
 ## Agenda
