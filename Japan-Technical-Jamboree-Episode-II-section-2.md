@@ -92,4 +92,6 @@ Free/無料
 
 [Japan Technical Jamboree Episode II](https://japan-technical-jamboree-episode-2.github.io/)
 
+## コミュニケーションポータル
 
+[celf-jp Slack](https://celf-jp.slack.com)
