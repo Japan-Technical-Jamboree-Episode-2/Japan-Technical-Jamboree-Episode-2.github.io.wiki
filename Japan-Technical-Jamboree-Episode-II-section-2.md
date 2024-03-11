@@ -47,7 +47,7 @@ Free/無料
 
 配信は以下URLから接続をお願いします。
 
-<img src="https://github.com/Japan-Technical-Jamboree-Episode-2/Japan-Technical-Jamboree-Episode-2.github.io/assets/458281/538d2d42-3bcc-46c9-b719-382b678fd970" width="10%" />
+<img src="https://github.com/Japan-Technical-Jamboree-Episode-2/Japan-Technical-Jamboree-Episode-2.github.io/assets/458281/538d2d42-3bcc-46c9-b719-382b678fd970" width="25%" />
 
 [https://bit.ly/4aV0CzH​](https://teams.microsoft.com/l/meetup-join/19:meeting_ZjdkYTM5MjctNGQ5Zi00YTZhLTk4YzctZWUzNWRmMWYyYzIz@thread.v2/0?context=%7B%22Tid%22:%22a19f121d-81e1-4858-a9d8-736e267fd4c7%22,%22Oid%22:%22c730ae8e-595c-4fb9-b172-45bba119e686%22%7D)
 
