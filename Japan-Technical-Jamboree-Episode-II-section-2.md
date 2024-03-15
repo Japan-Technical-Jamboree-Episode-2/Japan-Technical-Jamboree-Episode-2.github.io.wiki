@@ -62,7 +62,7 @@ Free/無料
 |---:|:---|:---|:---|-----|
 |  9:30-10:00 | Preparation (can enter the venue) | 準備 (入場可能) |  | |
 | 10:00-10:15 | Opening Remarks | 開会のあいさつ |  |
-| 10:15-11:30 | Status of Embedded Linux |  | Tim Bird | [Video](https://youtu.be/2n7x7282dK4)<br>[Slide](https://github.com/Japan-Technical-Jamboree-Episode-2/Japan-Technical-Jamboree-Episode-2.github.io/blob/main/slides/20240308/Status-of-Embedded-Linux-2024-03.pdf)|
+| 10:15-11:30 | Status of Embedded Linux |  | Tim Bird | [Video](https://youtu.be/2n7x7282dK4)<br>[Slides](https://github.com/Japan-Technical-Jamboree-Episode-2/Japan-Technical-Jamboree-Episode-2.github.io/blob/main/slides/20240308/Status-of-Embedded-Linux-2024-03.pdf)|
 | 11:30-13:00 | Lunch break | お昼休憩 | - |  |
 | 13:00-14:00 | Break and Demonstrations | 休憩時間/デモ展示タイム |  | 持ち寄ったデモ展示の見学とフリートークのための時間 |
 | 14:00-14:30 | Introduction of SapientML, an AutoML open source project from LF AI&Data  | LF AI&Dataの自動機械学習OSS SapientMLの紹介 | Taisei Kakibuchi/垣渕 太成 | [Video](https://youtu.be/dANXKLIamHE) |
