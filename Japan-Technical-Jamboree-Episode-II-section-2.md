@@ -68,7 +68,7 @@ Free/無料
 | 14:00-14:30 | Introduction of SapientML, an AutoML open source project from LF AI&Data  | LF AI&Dataの自動機械学習OSS SapientMLの紹介 | Taisei Kakibuchi/垣渕 太成 | [Video](https://youtu.be/dANXKLIamHE) |
 | 14:30-15:00 | Harnessing OSS Tools to Streamline Update Change Impact Analysis for Cloud Native App | OSSツールを活用したクラウドネイティブアプリのアップデート影響分析 | Noboru Iwamatsu/岩松 昇,  Daiki Mizokami/溝上 大輝 | [Video](https://youtu.be/BjR71gOtPGw) |
 | 15:00-15:10 | Break and Demonstrations  | 休憩時間/デモ展示タイム |  | 持ち寄ったデモ展示の見学とフリートークのための時間 |
-| 15:10-15:40 | Introduction to R-Car S4 Starter Kit and R-Car S4 Whitebox SDK | R-Car S4 Starter KitとR-Car S4 Whitebox SDKの紹介 | Ayumi Nakamichi/中道 安祐未 | Open Source Summit Japanの講演と同内容を予定<br>・Starter Kit 10分<br>・Whitebox SDK 10分<br>・デモ 5分<br>・Q/A 5分 <br> [Video](https://youtu.be/AcP8znR8-2M) |
+| 15:10-15:40 | Introduction to R-Car S4 Starter Kit and R-Car S4 Whitebox SDK | R-Car S4 Starter KitとR-Car S4 Whitebox SDKの紹介 | Ayumi Nakamichi/中道 安祐未 | Open Source Summit Japanの講演と同内容を予定<br>・Starter Kit 10分<br>・Whitebox SDK 10分<br>・デモ 5分<br>・Q/A 5分 <br> [Video](https://youtu.be/AcP8znR8-2M)<br>[Slide](https://github.com/Japan-Technical-Jamboree-Episode-2/Japan-Technical-Jamboree-Episode-2.github.io/blob/main/slides/20240308/20240308_Jamboree_R-CarS4_WhiteboxSDK.pdf) |
 | 15:40-16:00 | Linux Kernel LTS Study Group are now open! | Linux Kernel LTS 勉強会はじめます | Hirotaka Motai/茂田井 寛隆 | [Video](https://youtu.be/zKvJDTJ71a4) |
 | 16:00-16:15 | KiCad 8 arrived! (maybe)| KiCad8 リリース! (多分) | TOKITA Hiroshi/常田 裕士 | LTレベルでKiCad8の紹介を予定 (枠/時間調整変更可) <br> [Video](https://youtu.be/2dmOwgtFq04) |
 | 16:15-16:35 | Wrote an OSS license explanation article! | OSSライセンス解説記事を執筆しました! | Shinji Matsunaga/松永 慎司 | |
