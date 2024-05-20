@@ -64,17 +64,6 @@ Free/無料
 |---:|:---|:---|:---|-----|
 |  9:30-10:00 | Preparation (can enter the venue) | 準備 (入場可能) |  | |
 | 10:00-10:15 | Opening Remarks | 開会のあいさつ |  |
-| 10:15-11:30 | Status of Embedded Linux |  | Tim Bird | [Video](https://youtu.be/2n7x7282dK4)<br>[Slides](https://github.com/Japan-Technical-Jamboree-Episode-2/Japan-Technical-Jamboree-Episode-2.github.io/blob/main/slides/20240308/Status-of-Embedded-Linux-2024-03.pdf)|
-| 11:30-13:00 | Lunch break | お昼休憩 | - |  |
-| 13:00-14:00 | Break and Demonstrations | 休憩時間/デモ展示タイム |  | 持ち寄ったデモ展示の見学とフリートークのための時間 |
-| 14:00-14:30 | Introduction of SapientML, an AutoML open source project from LF AI&Data  | LF AI&Dataの自動機械学習OSS SapientMLの紹介 | Taisei Kakibuchi/垣渕 太成 | [Video](https://youtu.be/dANXKLIamHE) |
-| 14:30-15:00 | Harnessing OSS Tools to Streamline Update Change Impact Analysis for Cloud Native App | OSSツールを活用したクラウドネイティブアプリのアップデート影響分析 | Noboru Iwamatsu/岩松 昇,  Daiki Mizokami/溝上 大輝 | [Video](https://youtu.be/BjR71gOtPGw) |
-| 15:00-15:10 | Break and Demonstrations  | 休憩時間/デモ展示タイム |  | 持ち寄ったデモ展示の見学とフリートークのための時間 |
-| 15:10-15:40 | Introduction to R-Car S4 Starter Kit and R-Car S4 Whitebox SDK | R-Car S4 Starter KitとR-Car S4 Whitebox SDKの紹介 | Ayumi Nakamichi/中道 安祐未 | Open Source Summit Japanの講演と同内容を予定<br>・Starter Kit 10分<br>・Whitebox SDK 10分<br>・デモ 5分<br>・Q/A 5分 <br> [Video](https://youtu.be/AcP8znR8-2M)<br>[Slide](https://github.com/Japan-Technical-Jamboree-Episode-2/Japan-Technical-Jamboree-Episode-2.github.io/blob/main/slides/20240308/20240308_Jamboree_R-CarS4_WhiteboxSDK.pdf) |
-| 15:40-16:00 | Linux Kernel LTS Study Group are now open! | Linux Kernel LTS 勉強会はじめます | Hirotaka Motai/茂田井 寛隆 | [Video](https://youtu.be/zKvJDTJ71a4) |
-| 16:00-16:15 | KiCad 8 arrived! (maybe)| KiCad8 リリース! (多分) | TOKITA Hiroshi/常田 裕士 | LTレベルでKiCad8の紹介を予定 (枠/時間調整変更可) <br> [Video](https://youtu.be/2dmOwgtFq04) |
-| 16:15-16:35 | Wrote an OSS license explanation article! | OSSライセンス解説記事を執筆しました! | Shinji Matsunaga/松永 慎司 | |
-| 16:35-16:55 | QemuEPC: Design overview and current status| QemuEPC の設計と進捗 | Shunsuke Mie/弥栄　俊介 | [Video](https://youtu.be/Ali-PEE9X0w) |
 | 16:55-17:30 | ~BoF: Linux Kernel LTS~ |  | Teppei Asaba, Fujitsu | 15:40のセッションと合併します |
 
 ## デモ展示/ Demo Showcase
