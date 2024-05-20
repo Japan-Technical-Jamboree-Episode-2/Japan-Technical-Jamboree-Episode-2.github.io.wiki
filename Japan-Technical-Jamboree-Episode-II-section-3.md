@@ -49,6 +49,8 @@ Free/無料
 
 [https://bit.ly/4aV0CzH​](https://teams.microsoft.com/l/meetup-join/19:meeting_ZjdkYTM5MjctNGQ5Zi00YTZhLTk4YzctZWUzNWRmMWYyYzIz@thread.v2/0?context=%7B%22Tid%22:%22a19f121d-81e1-4858-a9d8-736e267fd4c7%22,%22Oid%22:%22c730ae8e-595c-4fb9-b172-45bba119e686%22%7D)
 
+[https://bit.ly/3WI8jV1]
+
 ![bit ly_3wi8jv1](https://github.com/Japan-Technical-Jamboree-Episode-2/Japan-Technical-Jamboree-Episode-2.github.io/assets/99245379/1cdf6762-ce38-426f-8963-eb9608f8b924)
 
 
