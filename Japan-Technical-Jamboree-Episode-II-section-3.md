@@ -61,6 +61,7 @@ Free/無料
 |  9:30-10:00 | Preparation (can enter the venue) | 準備 (入場可能) |  | |
 | 10:00-10:15 | Opening Remarks | 開会のあいさつ |  |
 | 10:15-12:00 | 予約 | 予約 |  | |
+| 11:30-13:00 | Lunch break | お昼休憩 | - |
 | 16:55-17:30 | ~BoF: Linux Kernel LTS~ |  | Teppei Asaba, Fujitsu | 15:40のセッションと合併します |
 
 ## デモ展示/ Demo Showcase
