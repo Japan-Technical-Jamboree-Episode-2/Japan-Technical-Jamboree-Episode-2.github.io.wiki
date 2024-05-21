@@ -70,12 +70,11 @@ Free/無料
 
 | Demo Title | abstract |
 |:---|:---|
-| R-Car S4 Whitebox SDK demo | R-Car H3とRH850のFOTA |
 | 空き |  |
 
 ## 懇親会/Dinner
 
-[懇親会エントリーはこちら](https://japan-technical-jamboree-episode-2.connpass.com/event/305812/)
+準備中
 
 ## イベントの紹介
 
