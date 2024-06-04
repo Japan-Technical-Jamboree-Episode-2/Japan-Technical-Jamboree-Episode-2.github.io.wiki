@@ -56,7 +56,8 @@ Free/無料
 | 10:00-10:15 | Opening Remarks | 開会のあいさつ |  |
 | 10:15-12:00 | Reserved | 予約 |  | |
 | 11:30-13:00 | Lunch break | お昼休憩 | - |
-| 13:00-17:30 |  |  |  |  |
+| 13:00-15:30 |  |  |  |  |
+| 15:30-17:30 | Kernel LTS Study 3 | LTSカーネル勉強会 3(仮) | Hirotaka Motai | このセッションはチャタムハウス・ルールでお願いします |
 
 ## デモ展示/ Demo Showcase
 
