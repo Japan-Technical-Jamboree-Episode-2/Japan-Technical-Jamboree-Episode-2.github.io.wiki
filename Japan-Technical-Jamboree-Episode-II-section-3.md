@@ -41,7 +41,7 @@ Free/無料
 
 [https://bit.ly/3WI8jV1](https://bit.ly/3WI8jV1)
 
-![bit ly_3wi8jv1](https://github.com/Japan-Technical-Jamboree-Episode-2/Japan-Technical-Jamboree-Episode-2.github.io/assets/99245379/1cdf6762-ce38-426f-8963-eb9608f8b924)
+<img src="https://github.com/Japan-Technical-Jamboree-Episode-2/Japan-Technical-Jamboree-Episode-2.github.io/assets/99245379/1cdf6762-ce38-426f-8963-eb9608f8b924" width="25%" />
 
 
 ## Agenda
