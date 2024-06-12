@@ -59,7 +59,7 @@ Free/無料
 | 13:00-14:30 | Announcement: Zephyr meetup will be held tomorrow at OpenSourceConference 2024 Hokkaido #osc24do | 告知: 明日のOpenSourceConference 2024 北海道 で Zephyr ミートアップをやります|  |  |
 | 13:30-14:00 | AGL NT Kanazawa Exhibision Report | 金沢にAGLの展示に行ってきました。 |  |  |
 | 14:00-15:30 |  |  |  |  |
-| 15:30-17:30 | Kernel LTS Study 3 | LTSカーネル勉強会 3(仮) | Hirotaka Motai | このセッションはチャタムハウス・ルールでお願いします |
+| 15:30-17:30 | Kernel LTS Study 3 | LTSカーネル勉強会 3(仮) | Hirotaka Motai |  |
 
 ## デモ展示/ Demo Showcase
 
