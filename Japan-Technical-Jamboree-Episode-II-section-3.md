@@ -71,7 +71,7 @@ Free/無料
 
 ## 懇親会/Dinner
 
-準備中
+https://japan-technical-jamboree-episode-2.connpass.com/event/320013/
 
 ## イベントの紹介
 
