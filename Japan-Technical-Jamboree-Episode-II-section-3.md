@@ -60,7 +60,7 @@ QRコードを使用しフラッパーゲート通過後、向かって左手の
 | 10:00-10:15 | Opening Remarks | 開会のあいさつ |  |
 | 10:15-12:00 | Reserved | 予約 |  | |
 | 11:30-13:00 | Lunch break | お昼休憩 | - |
-| 13:00-13:30 | Announcement: Zephyr meetup will be held tomorrow at OpenSourceConference 2024 Hokkaido #osc24do | 告知: 明日のOpenSourceConference 2024 北海道 で Zephyr ミートアップをやります| Yasushi SHOJI |  |
+| 13:00-13:30 | Announcement: Zephyr meetup will be held tomorrow at OpenSourceConference 2024 Hokkaido #osc24do | 告知: 明日のOpenSourceConference 2024 北海道 で Zephyr ミートアップをやります| Yasushi SHOJI | 札幌からオンライン発表 |
 | 13:30-14:00 | AGL NT Kanazawa Exhibision Report | 金沢にAGLの展示に行ってきました。 | Akira Nagai |  |
 | 14:00-16:00 |  |  |  |  |
 | 16:00-17:30 | Kernel LTS Study 3 | LTSカーネル勉強会 3(仮) | Hirotaka Motai |  |
