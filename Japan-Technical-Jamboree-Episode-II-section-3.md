@@ -62,8 +62,10 @@ QRコードを使用しフラッパーゲート通過後、向かって左手の
 | 11:30-13:00 | Lunch break | お昼休憩 | - |
 | 13:00-13:30 | Announcement: Zephyr meetup will be held tomorrow at OpenSourceConference 2024 Hokkaido #osc24do | 告知: 明日のOpenSourceConference 2024 北海道 で Zephyr ミートアップをやります| Yasushi SHOJI | 札幌からオンライン発表 |
 | 13:30-14:00 | AGL NT Kanazawa Exhibision Report | 金沢にAGLの展示に行ってきました。 | Akira Nagai |  |
-| 15:15-15:45 | The time for Lightning Talk | LTのお時間 |  | 挑戦者求ム！ |
-| 15:45-16:00 | break | 休憩 | - |
+| 14:00-14:30 |  |  |  |  |
+| 14:30-15:00 |  |  |  |  |
+| 15:00-15:30 |  |  |  |  |
+| 15:30-16:00 | The time for Lightning Talk | LTのお時間 |  | 挑戦者求ム！ |
 | 16:00-17:30 | Kernel LTS Study 3 | LTSカーネル勉強会 3(仮) | Hirotaka Motai |  |
 
 ## デモ展示/ Demo Showcase
