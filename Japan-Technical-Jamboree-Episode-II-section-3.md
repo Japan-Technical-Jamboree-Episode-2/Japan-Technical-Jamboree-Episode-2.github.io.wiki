@@ -66,7 +66,7 @@ QRコードを使用しフラッパーゲート通過後、向かって左手の
 | 14:30-15:00 | Make ftrace_regs a common trace interface for function entry/exit tracing |  | Masami Hiramatsu |  |
 | 15:00-15:30 | T.B.A |  | Dr. Y |  |
 | 15:30-15:45 | Introduction to probe-rs and my latest contributions | probe-rsの紹介と最近の貢献紹介 | Toshifumi NISHINAGA |  |
-| 15:45-16:00 | The time for Lightning Talk | LTのお時間 |  | 挑戦者求ム！ |
+| 15:45-16:00 | The time for Lightning Talk | LTのお時間 | 広瀬さん, et al | 挑戦者求ム！ |
 | 16:00-17:30 | Kernel LTS Study 3 | LTSカーネル勉強会 3(仮) | Hirotaka Motai |  |
 
 ## デモ展示/ Demo Showcase
