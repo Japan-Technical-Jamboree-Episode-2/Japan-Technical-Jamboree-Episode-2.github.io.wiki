@@ -61,15 +61,16 @@ QRコードを使用しフラッパーゲート通過後、向かって左手の
 |---:|:---|:---|:---|-----|
 |  9:30-10:00 | Preparation (can enter the venue) | 準備 (入場可能) |  | |
 | 10:00-10:15 | Opening Remarks | 開会のあいさつ |  |
-| 10:15-11:30 | Status of Embedded Linux |  | Tim Bird | |
-| 11:30-13:00 | Lunch break | お昼休憩 | - |
+| 10:15-11:30 | Status of Embedded Linux |  | Tim Bird | Remote |
+| 11:30-11:45 | (LT) Introduction to probe-rs and my latest contributions | (LT) probe-rsの紹介と最近の貢献紹介 | Toshifumi NISHINAGA | Remote |
+| 11:45-13:00 | Lunch break | お昼休憩 | - |
 | 13:00-13:30 | Announcement: Zephyr meetup will be held tomorrow at OpenSourceConference 2024 Hokkaido #osc24do | 告知: 明日のOpenSourceConference 2024 北海道 で Zephyr ミートアップをやります| Yasushi SHOJI | 札幌からオンライン発表 |
 | 13:30-14:00 | AGL NT Kanazawa Exhibision Report | 金沢にAGLの展示に行ってきました。 | Akira Nagai |  |
 | 14:00-14:30 | (tentative) Linux Performance Observability - Visualization of system behavior in embedded Products by using procfs | procfsを用いた組込機器におけるシステム挙動の見える化 | Hu Yizhong, Tomonari Okuno |  |
-| 14:30-15:00 | use ftrace_regs for function tracing |  | Masami Hiramatsu |  |
-| 15:00-15:30 | Porting AGL CES2024 Container Demo to RK3588 | AGL CES2024 Container Demoを、RK3588にポーティング | Dr. Y (An AGL Member) |  |
-| 15:30-15:45 | (LT) Introduction to probe-rs and my latest contributions | (LT) probe-rsの紹介と最近の貢献紹介 | Toshifumi NISHINAGA |  |
-| 15:45-16:00 | The time for Lightning Talk | LTのお時間 | 広瀬さん, et al. | 挑戦者求ム！ |
+| 14:30-14:45 | Networking |  |  |  |
+| 14:45-15:15 | use ftrace_regs for function tracing |  | Masami Hiramatsu |  |
+| 15:15-15:45 | Porting AGL CES2024 Container Demo to RK3588 | AGL CES2024 Container Demoを、RK3588にポーティング | Dr. Y (An AGL Member) | Remote |
+| 15:45-16:00 | The time for Lightning Talk | LTのお時間 | Tomoyuki HIROSE, et al. | 挑戦者求ム！ |
 | 16:00-17:30 | Kernel LTS Study 3 | LTSカーネル勉強会 3(仮) | Hirotaka Motai |  |
 
 ## デモ展示/ Demo Showcase
