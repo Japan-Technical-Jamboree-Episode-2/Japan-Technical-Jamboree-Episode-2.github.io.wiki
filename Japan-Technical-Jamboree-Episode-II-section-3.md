@@ -71,7 +71,7 @@ QRコードを使用しフラッパーゲート通過後、向かって左手の
 | 14:45-15:15 | use ftrace_regs for function tracing | 去年のLPCの発表の一つを紹介します。 | Masami Hiramatsu | [Video](https://youtu.be/-i20WCr-7cA) |
 | 15:15-15:45 | A porting case study AGL CES2024 Container Demo to RK3588 board | AGL CES2024 Container Demo の、RK3588ボード移植事例 | Dr. Y (An AGL Member) | Remote, [Video](https://youtu.be/GqWFpQDHGfc) |
 | 15:45-16:00 | (LT) Create a QEMU device and try QTest | QEMUのデバイスを自作してQTestを試してみる | Tomoyuki HIROSE/広瀬 智之 | [Video](https://youtu.be/hsIrrqbs9CA) |
-| 16:00-17:30 | Kernel LTS Study 3 | LTSカーネル勉強会 3 | Hirotaka Motai |  |
+| 16:00-17:30 | Kernel LTS Study 3 | LTSカーネル勉強会 3 | Hirotaka Motai | [Video](https://youtu.be/RurR1-SehBo) |
 
 ## デモ展示/ Demo Showcase
 
