@@ -66,7 +66,7 @@ QRコードを使用しフラッパーゲート通過後、向かって左手の
 | 11:45-13:00 | Lunch break | お昼休憩 | - |
 | 13:00-13:30 | Announcement: Zephyr meetup will be held tomorrow at OpenSourceConference 2024 Hokkaido #osc24do | 告知: 明日のOpenSourceConference 2024 北海道 で Zephyr ミートアップをやります| Yasushi SHOJI | 札幌からオンライン発表 ※当日11:00より、Jamboree本編と同じURLで中継します。 [Video](https://youtu.be/6e0NN_PhWh8) |
 | 13:30-14:00 | AGL NT Kanazawa Exhibision Report | 金沢にAGLの展示に行ってきました。 | Akira Nagai |  |
-| 14:00-14:30 | Linux Performance Observability - Visualization of system behavior in embedded Products by using procfs | procfsを用いた組込機器におけるシステム挙動の見える化 | Hu Yizhong, Tomonari Okuno |  |
+| 14:00-14:30 | Linux Performance Observability - Visualization of system behavior in embedded Products by using procfs | procfsを用いた組込機器におけるシステム挙動の見える化 | Hu Yizhong, Tomonari Okuno | [Video](https://youtu.be/F9hmQfgT3JQ) |
 | 14:30-14:45 | Networking |  |  |  |
 | 14:45-15:15 | use ftrace_regs for function tracing | 去年のLPCの発表の一つを紹介します。 | Masami Hiramatsu |  |
 | 15:15-15:45 | A porting case study AGL CES2024 Container Demo to RK3588 board | AGL CES2024 Container Demo の、RK3588ボード移植事例 | Dr. Y (An AGL Member) | Remote |
