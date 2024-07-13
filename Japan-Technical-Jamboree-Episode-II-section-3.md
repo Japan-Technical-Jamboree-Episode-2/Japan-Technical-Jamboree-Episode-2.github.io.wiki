@@ -69,7 +69,7 @@ QRコードを使用しフラッパーゲート通過後、向かって左手の
 | 14:00-14:30 | Linux Performance Observability - Visualization of system behavior in embedded Products by using procfs | procfsを用いた組込機器におけるシステム挙動の見える化 | Hu Yizhong, Tomonari Okuno | [Video](https://youtu.be/F9hmQfgT3JQ) |
 | 14:30-14:45 | Networking |  |  |  |
 | 14:45-15:15 | use ftrace_regs for function tracing | 去年のLPCの発表の一つを紹介します。 | Masami Hiramatsu | [Video](https://youtu.be/-i20WCr-7cA) |
-| 15:15-15:45 | A porting case study AGL CES2024 Container Demo to RK3588 board | AGL CES2024 Container Demo の、RK3588ボード移植事例 | Dr. Y (An AGL Member) | Remote |
+| 15:15-15:45 | A porting case study AGL CES2024 Container Demo to RK3588 board | AGL CES2024 Container Demo の、RK3588ボード移植事例 | Dr. Y (An AGL Member) | Remote, [Video](https://youtu.be/GqWFpQDHGfc) |
 | 15:45-16:00 | The time for Lightning Talk | LTのお時間 | Tomoyuki HIROSE, et al. | 挑戦者求ム！ |
 | 16:00-17:30 | Kernel LTS Study 3 | LTSカーネル勉強会 3 | Hirotaka Motai |  |
 
