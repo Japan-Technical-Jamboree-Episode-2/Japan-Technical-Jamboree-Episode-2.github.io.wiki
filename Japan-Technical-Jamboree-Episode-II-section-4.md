@@ -48,8 +48,7 @@ QRコードを使用しフラッパーゲート通過後、向かって左手の
 
 [https://bit.ly/4cg0pqd](https://bit.ly/4cg0pqd)
 
-![bit ly_4cg0pqd](https://github.com/user-attachments/assets/5b62f804-b41a-4a93-ab4f-16034f5aa77e)
-
+<img src="https://github.com/user-attachments/assets/5b62f804-b41a-4a93-ab4f-16034f5aa77e" width="25%" />
 
 ## Agenda
 
