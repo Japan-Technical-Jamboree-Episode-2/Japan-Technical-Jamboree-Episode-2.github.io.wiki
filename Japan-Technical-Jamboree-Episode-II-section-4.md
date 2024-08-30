@@ -67,6 +67,7 @@ QRコードを使用しフラッパーゲート通過後、向かって左手の
 |  | |
 |  | |
 |  | |
+| 16:00-17:30 | Kernel LTS Study 6 | LTSカーネル勉強会 6 | Hirotaka Motai | |
 
 ## デモ展示/ Demo Showcase
 
