@@ -60,9 +60,8 @@ QRコードを使用しフラッパーゲート通過後、向かって左手の
 |---:|:---|:---|:---|-----|
 |  9:30-10:00 | Preparation (can enter the venue) | 準備 (入場可能) |  | |
 | 10:00-10:15 | Opening Remarks | 開会のあいさつ |  |
-|  | |
-|  | |
-| 11:45-13:00 | Lunch break | お昼休憩 | - |
+| 10:15-11:30 | Status of Embedded Linux | | Tim Bird | Remote |
+| 11:30-13:00 | Lunch break | お昼休憩 | - |
 |  | |
 |  | |
 |  | |
