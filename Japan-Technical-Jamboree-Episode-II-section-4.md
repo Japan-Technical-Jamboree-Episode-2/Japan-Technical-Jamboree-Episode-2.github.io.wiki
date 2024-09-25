@@ -62,7 +62,7 @@ QRコードを使用しフラッパーゲート通過後、向かって左手の
 | 10:00-10:15 | Opening Remarks | 開会のあいさつ |  |
 | 10:15-11:30 | Status of Embedded Linux | | Tim Bird | Remote |
 | 11:30-13:00 | Lunch break | お昼休憩 | - |
-| 13:00-14:00 | Supporting Status of RaspberryPi Pico2 in zephyr | ラズパイピコ2のZephyrでのサポート状況 | TOKITA Hiroshi | |
+| 13:00-13:30 | Supporting Status of RaspberryPi Pico2 in zephyr | ラズパイピコ2のZephyrでのサポート状況 | TOKITA Hiroshi | |
 |  | |
 |  | |
 | 15:00-15:40 | CIP OSSEU Recap | OSSEUの私のセッションを日本語解説 | Yoshitake Kobayashi | |
@@ -74,7 +74,7 @@ QRコードを使用しフラッパーゲート通過後、向かって左手の
 
 | Demo Title | abstract |
 |:---|:---|
-| 空き |  |
+| ZephyrRTOS on RaspberryPi Pico2 |  |
 
 ## 懇親会/Dinner
 今回は現地募集します！
