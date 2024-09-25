@@ -65,7 +65,7 @@ QRコードを使用しフラッパーゲート通過後、向かって左手の
 | 13:00-14:00 | Supporting Status of RaspberryPi Pico2 in zephyr | ラズパイピコ2のZephyrでのサポート状況 | TOKITA Hiroshi | |
 |  | |
 |  | |
-|  | |
+| 15:00-15:50 | CIP OSSEU Recap | OSSEUの私のセッションを日本語解説 | Yoshitake Kobayashi | |
 | 16:00-17:30 | Kernel LTS Study 6 | LTSカーネル勉強会 6 | Hirotaka Motai | |
 
 ## デモ展示/ Demo Showcase
