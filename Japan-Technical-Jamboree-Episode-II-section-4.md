@@ -24,12 +24,14 @@ QRコードを使用しフラッパーゲート通過後、向かって左手の
 ### 会場までのアクセス
 エレベーターが3カ所あり、入り口から一番奥のエレベーターが26F行きになります。
 QRコード専用のフラッパーゲートは赤丸で囲んだ部分になります。
+
 ※静脈認証専用のフラッパーゲートとQRコード対応のフラッパーゲートがありますのでご注意ください。
 
 <img src="https://github.com/ito-yu1/practice-git/blob/master/images/hall.png" width="500">
 
 
 ゲートを通過後、こちらの表示のあるエレベーターをご利用ください。
+
 ※エレベーターが3カ所あり、入り口から一番奥のエレベータが26F行きになります。
 
 <img src="https://github.com/ito-yu1/practice-git/blob/master/images/elevator.jpg" width="500">
