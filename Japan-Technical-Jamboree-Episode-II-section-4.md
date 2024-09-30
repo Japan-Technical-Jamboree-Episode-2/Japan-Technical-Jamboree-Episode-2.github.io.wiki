@@ -31,6 +31,7 @@ QRコード専用のフラッパーゲートは赤丸で囲んだ部分になり
 
 
 ゲートを通過後、以下の表示のあるエレベーターをご利用ください。
+
 ※エレベーターが3カ所あり、入り口から一番奥のエレベータが26F行きになります。
 
 <img src="https://github.com/ito-yu1/practice-git/blob/master/images/elevator.jpg" width="500">
