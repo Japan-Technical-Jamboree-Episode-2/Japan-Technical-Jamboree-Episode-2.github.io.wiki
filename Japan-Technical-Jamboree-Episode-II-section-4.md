@@ -83,9 +83,10 @@ QRコード専用のフラッパーゲートは赤丸で囲んだ部分になり
 | 11:30-13:00 | Lunch break | お昼休憩 | - |
 | 13:00-13:30 | Supporting Status of RaspberryPi Pico2 in zephyr | ラズパイピコ2のZephyrでのサポート状況 | TOKITA Hiroshi | |
 | 13:30-14:00 | COSCUP@Taipei report | COSCUP報告(仮)  | |
-| | | | | |
+| 14:00-14:30 | | | | |
 | 14:30-15:00 | gerrit+ | gerrit と はやり の アレ | hidenorly | |
-| 15:00-15:40 | CIP OSSEU Recap | OSSEUの私のセッションを日本語解説 | Yoshitake Kobayashi | |
+| 15:00-15:20 | | | | |
+| 15:20-16:00 | CIP OSSEU Recap | OSSEUの私のセッションを日本語解説 | Yoshitake Kobayashi | |
 | 16:00-17:30 | Kernel LTS Study 6 | LTSカーネル勉強会 6 | Hirotaka Motai | |
 
 ## デモ展示/ Demo Showcase
