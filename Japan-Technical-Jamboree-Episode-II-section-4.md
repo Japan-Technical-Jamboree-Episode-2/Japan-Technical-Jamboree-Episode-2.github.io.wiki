@@ -77,7 +77,7 @@ QRコード専用のフラッパーゲートは赤丸で囲んだ部分になり
 
 | Time (JST) | Title | Title-J |Presenter | Note |
 |---:|:---|:---|:---|-----|
-|  9:30-10:00 | Preparation (can enter the venue) | 準備 (入場可能) |  | |
+|  9:30 | Door Open | 開場 |  | |
 | 10:00-10:15 | Opening Remarks | 開会のあいさつ |  |
 | 10:15-11:30 | Status of Embedded Linux | | Tim Bird | Remote |
 | 11:30-13:00 | Lunch break | お昼休憩 | - |
