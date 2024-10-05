@@ -82,7 +82,7 @@ QRコード専用のフラッパーゲートは赤丸で囲んだ部分になり
 | 10:15-11:30 | Status of Embedded Linux | | Tim Bird | Remote |
 | 11:30-13:00 | Lunch break | お昼休憩 | - |
 | 13:00-13:30 | Supporting Status of RaspberryPi Pico2 in zephyr | ラズパイピコ2のZephyrでのサポート状況 | TOKITA Hiroshi | |
-| 13:30-14:00 | COSCUP@Taipei report | COSCUP報告(仮)  | |
+| 13:30-14:00 | COSCUP@Taipei report | COSCUP報告(仮)  | Dr. Y | |
 | 14:00-14:30 | gerrit+ | [gerrit と はやり の アレ](https://github.com/hidenorly/gerrit-util/blob/main/gerrit%20plus.pdf) | hidenorly | |
 | 14:30-15:00 | Networking & Demo Showcase | デモ紹介タイム |  | |
 | 15:00-15:40 | CIP OSSEU Recap | OSSEUの私のセッションを日本語解説 | Yoshitake Kobayashi | |
