@@ -79,14 +79,14 @@ QRコード専用のフラッパーゲートは赤丸で囲んだ部分になり
 |---:|:---|:---|:---|-----|
 |  9:30 | Door Open | 開場 |  | |
 | 10:00-10:15 | Opening Remarks | 開会のあいさつ |  |
-| 10:15-11:30 | Status of Embedded Linux | | Tim Bird | Remote |
+| 10:15-11:30 | Status of Embedded Linux | | Tim Bird | Remote, [Video](https://youtu.be/xU_xwH2IGn0) |
 | 11:30-13:00 | Lunch break | お昼休憩 | - |
-| 13:00-13:30 | Supporting Status of RaspberryPi Pico2 in zephyr | ラズパイピコ2のZephyrでのサポート状況 | TOKITA Hiroshi | |
-| 13:30-14:00 | COSCUP@Taipei report | COSCUP報告(仮)  | Dr. Y | |
-| 14:00-14:30 | gerrit+ | [gerrit と はやり の アレ](https://github.com/hidenorly/gerrit-util/blob/main/gerrit%20plus.pdf) | hidenorly | |
+| 13:00-13:30 | Supporting Status of RaspberryPi Pico2 in zephyr | ラズパイピコ2のZephyrでのサポート状況 | TOKITA Hiroshi | [Video](https://youtu.be/7BjYMc9g7L4) |
+| 13:30-14:00 | COSCUP@Taipei report | COSCUP報告(仮)  | Dr. Y | [Video](https://youtu.be/W1FhJfAotbs) |
+| 14:00-14:30 | gerrit+ | [gerrit と はやり の アレ](https://github.com/hidenorly/gerrit-util/blob/main/gerrit%20plus.pdf) | hidenorly | [Video](https://youtu.be/1Lz9oMdsbys) |
 | 14:30-15:00 | Networking & Demo Showcase | デモ紹介タイム |  | |
-| 15:00-15:40 | CIP OSSEU Recap | OSSEUの私のセッションを日本語解説 | Yoshitake Kobayashi | |
-| 15:40-17:10 | Kernel LTS Study 6 | LTSカーネル勉強会 6 | Hirotaka Motai | |
+| 15:00-15:40 | CIP OSSEU Recap | OSSEUの私のセッションを日本語解説 | Yoshitake Kobayashi | [Video](https://youtu.be/7-oCPXA0pUY) |
+| 15:40-17:10 | Kernel LTS Study 6 | LTSカーネル勉強会 6 | Hirotaka Motai | [Video](https://youtu.be/5FR0x--KEuQ) |
 
 ## デモ展示/ Demo Showcase
 
