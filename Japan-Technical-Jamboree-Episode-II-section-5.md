@@ -75,6 +75,7 @@ QRコード専用のフラッパーゲートは赤丸で囲んだ部分になり
 | Time (JST) | Title | Title-J |Presenter | Note |
 |---:|:---|:---|:---|-----|
 |  9:30 | Door Open | 開場 |  | |
+| 16:30 - 17:00 | LTS Study | LTS勉強会 | Hirotaka Motai | 最後セッションを希望 |
 
 
 ## デモ展示/ Demo Showcase
