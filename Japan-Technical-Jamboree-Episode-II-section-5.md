@@ -75,8 +75,16 @@ QRコード専用のフラッパーゲートは赤丸で囲んだ部分になり
 | Time (JST) | Title | Title-J |Presenter | Note |
 |---:|:---|:---|:---|-----|
 |  9:30 | Door Open | 開場 |  | |
-| 16:30 - 17:00 | LTS Study | LTS勉強会 | Hirotaka Motai | 最後セッションを希望 |
-
+| 10:00 - 10:15 | Opening Remarks | | | |
+| 10:15 - 11:30 | Status of Embedded Linux | | Tim Bird | Remote |
+| 11:30 - 13:00 | Lunch on your own | | | |
+| 13:00 - 13:40 | | | | |
+| 13:40 - 14:20 | | | | |
+| 14:20 - 15:00 | | | | |
+| 15:00 - 15:30 | Networking | | | |
+| 15:30 - 16:10 | | | | |
+| 16:10 - 16:50 | | | | |
+| 16:50 - 17:30 | LTS Study | LTS勉強会 | Hirotaka Motai | 最後セッションを希望 |
 
 ## デモ展示/ Demo Showcase
 
