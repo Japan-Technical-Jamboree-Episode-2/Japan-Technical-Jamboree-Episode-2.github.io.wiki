@@ -80,7 +80,7 @@ QRコード専用のフラッパーゲートは赤丸で囲んだ部分になり
 | 11:30 - 13:00 | Lunch on your own | | | |
 | 13:00 - 13:40 | | | | |
 | 13:40 - 14:20 | | | | |
-| 14:20 - 15:00 | | | | |
+| 14:20 - 15:00 | Unique SDx Initiatives | 独自SDxの取り組み | Akira Sugiyama | |
 | 15:00 - 15:30 | Networking | | | |
 | 15:30 - 16:10 | Reserved for OpenChain | | | |
 | 16:10 - 16:50 | | | | |
