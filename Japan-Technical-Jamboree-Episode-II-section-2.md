@@ -21,7 +21,7 @@ Free/無料
 
 <img src="https://github.com/Japan-Technical-Jamboree-Episode-2/Japan-Technical-Jamboree-Episode-2.github.io/assets/458281/f9c89845-b3e7-43c5-959e-d3f34cdc17c3" width="25%" />
 
-14:30以降は 090-2636-7135 (守屋) までご連絡ください。エントランスまで迎えに上がります。
+14:30以降は xxx-xxxx-xxxx (守屋) までご連絡ください。エントランスまで迎えに上がります。
 
 入館に際しまして、入館証のカードをお渡しします。
 恐縮ながら、以下の点につきましてご協力いただけますようお願い申し上げます。
