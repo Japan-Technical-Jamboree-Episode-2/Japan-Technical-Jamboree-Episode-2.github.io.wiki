@@ -64,7 +64,9 @@ QRコード専用のフラッパーゲートは赤丸で囲んだ部分になり
 
 ## 配信/Web
 
-準備中
+[http://bit.ly/Jamboree5](http://bit.ly/Jamboree5)
+
+<img src="https://github.com/user-attachments/assets/d12d56d8-b41b-4dec-90cd-f08dbf33b129" width="25%" />
 
 ## Agenda
 
