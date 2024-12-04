@@ -83,7 +83,7 @@ QRコード専用のフラッパーゲートは赤丸で囲んだ部分になり
 | 14:20 - 15:00 | Unique SDx Initiatives | 独自SDxの取り組み | Akira Sugiyama | |
 | 15:00 - 15:30 | Networking | | | |
 | 15:30 - 16:10 | Reserved for OpenChain | | | |
-| 16:10 - 16:50 | | | | |
+| 16:10 - 16:50 | New year gadget exchange party | 新年ガジェット交換会 | | |
 | 16:50 - 17:30 | LTS Study | LTS勉強会 | Hirotaka Motai | 最後セッションを希望 |
 
 ## デモ展示/ Demo Showcase
