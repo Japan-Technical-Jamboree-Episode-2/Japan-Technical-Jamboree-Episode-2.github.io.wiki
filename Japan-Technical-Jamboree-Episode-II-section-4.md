@@ -40,7 +40,7 @@ QRコード専用のフラッパーゲートは赤丸で囲んだ部分になり
 このドアはQRコードで解錠できません。
 スタッフ不在の場合は、お手数ですが以下にご連絡ください。
 
-担当：090-2636-7135 (守屋) 
+担当：xxx-xxxx-xxxx (守屋) 
 
 <img src="https://github.com/ito-yu1/practice-git/blob/master/images/26f.jpg" width="500">
 
