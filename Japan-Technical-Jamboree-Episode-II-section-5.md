@@ -84,7 +84,7 @@ QRコードを使用しフラッパーゲート通過後、向かって左手の
 | 10:15 - 11:30 | Status of Embedded Linux | | Tim Bird | Remote |
 | 11:30 - 13:00 | Lunch on your own | | | |
 | 13:00 - 13:40 | Invited lecture: | | Hiramatsu-san from Google | |
-| 13:40 - 14:20 | | | | |
+| 13:40 - 14:20 | The Challenge of calculating Software Carbon Intensity | ソフトウェアの炭素排出量算出に向けた取組み | Masayuki Terao, Tomonari Okuno | |
 | 14:20 - 15:00 | Unique SDx Initiatives | 独自SDxの取り組み | Akira Sugiyama | |
 | 15:00 - 15:30 | Networking | | | |
 | 15:30 - 16:10 | Reserved for OpenChain | | | |
