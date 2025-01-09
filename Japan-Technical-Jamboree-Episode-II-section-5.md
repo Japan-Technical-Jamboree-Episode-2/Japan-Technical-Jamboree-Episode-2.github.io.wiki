@@ -88,7 +88,7 @@ QRコードを使用しフラッパーゲート通過後、向かって左手の
 | 14:20 - 15:00 | Unique SDx Initiatives | 独自SDxの取り組み | Akira Sugiyama | |
 | 15:00 - 15:40 | OpenChain Intro | OpenChainの紹介 | OpenChain Japan Community Members | |
 | 15:40 - 16:10 | Networking | | | |
-| 16:10 - 16:30 | Rapid Handling of Vulnerabilities in the Supply Chain with SBOM and VEX | Yocto + SBOM + VEXの話 | Fujitsu member | |
+| 16:10 - 16:30 | Rapid Handling of Vulnerabilities in the Supply Chain with SBOM and VEX | Yocto + SBOM + VEXの話 | Akihiko Takahashi, Yoshihisa Morizumi | |
 | 16:30 - 16:50 | New year gadget exchange party | 新年ガジェット交換会 | TOKITA Hiroshi | |
 | 16:50 - 17:30 | LTS Study | LTS勉強会 | Hirotaka Motai | 最後セッションを希望 |
 
