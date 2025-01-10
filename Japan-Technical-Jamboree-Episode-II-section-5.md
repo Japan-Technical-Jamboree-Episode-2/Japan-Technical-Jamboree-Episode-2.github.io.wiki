@@ -83,7 +83,7 @@ QRコードを使用しフラッパーゲート通過後、向かって左手の
 | 10:00 - 10:15 | Opening Remarks | | | |
 | 10:15 - 11:30 | Status of Embedded Linux | | Tim Bird | Remote |
 | 11:30 - 13:00 | Lunch on your own | | | |
-| 13:00 - 13:40 | Invited lecture: | | Hiramatsu-san from Google | |
+| 13:00 - 13:40 | Invited lecture: Cleanup.h | | Hiramatsu-san from Google | |
 | 13:40 - 14:20 | The Challenge of calculating Software Carbon Intensity | ソフトウェアの炭素排出量算出に向けた取組み | Masayuki Terao, Tomonari Okuno | |
 | 14:20 - 15:00 | Unique SDx Initiatives | 独自SDxの取り組み | Akira Sugiyama | |
 | 15:00 - 15:40 | OpenChain Intro | OpenChainの紹介 | OpenChain Japan Community Members | |
@@ -91,6 +91,15 @@ QRコードを使用しフラッパーゲート通過後、向かって左手の
 | 16:10 - 16:30 | Rapid Handling of Vulnerabilities in the Supply Chain with SBOM and VEX | Yocto + SBOM + VEXの話 | Akihiko Takahashi, Yoshihisa Morizumi | |
 | 16:30 - 16:50 | New year gadget exchange party | 新年ガジェット交換会 | TOKITA Hiroshi | |
 | 16:50 - 17:30 | LTS Study | LTS勉強会 | Hirotaka Motai | 最後セッションを希望 |
+
+## 招待講演
+
+Google 平松様に "Claeanup.h" についてのご講演をいただきます。
+
+Recently, RAII (Resource Acquisition Initialization) was introduced into the Linux kernel by "cleanup.h". It has become widely used recently, but not many people know how it works and what it can do. In this talk, I will explain what "cleanup.h" is and how you can use it.
+
+ということで、皆さんの耳にも新しい話題になるかと思います。
+午後1:00からの講演の予定なので、是非皆様ご参加ください。
 
 ## デモ展示/ Demo Showcase
 
