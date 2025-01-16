@@ -89,7 +89,7 @@ QRコードを使用しフラッパーゲート通過後、向かって左手の
 | 15:00 - 15:40 | OpenChain Intro | OpenChainの紹介 | OpenChain Japan Community Members | |
 | 15:40 - 15:45 | LF AI & Data Japan Regional User Group Intro| LF AI & Data Japan Regional User Groupの紹介 | Kosaku Kimura, Fujitsu | |
 | 15:45 - 16:10 | Networking | | | |
-| 16:10 - 16:30 | Rapid Handling of Vulnerabilities in the Supply Chain with SBOM and VEX | Yocto + SBOM + VEXの話 | Akihiko Takahashi, Yoshihisa Morizumi, Fujitsu | |
+| 16:10 - 16:30 | Rapid Handling of Vulnerabilities in the Supply Chain with SBOM and VEX | Yocto + SBOM + VEXの話 | Yoshihisa Morizumi, Fujitsu | |
 | 16:30 - 16:50 | New year gadget exchange party | 新年ガジェット交換会 | TOKITA Hiroshi | |
 | 16:50 - 17:30 | LTS Study | LTS勉強会 | Hirotaka Motai | 最後セッションを希望 |
 
