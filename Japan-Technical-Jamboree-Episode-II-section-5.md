@@ -86,7 +86,7 @@ QRコードを使用しフラッパーゲート通過後、向かって左手の
 | 13:00 - 13:40 | Invited lecture: Cleanup.h | | Hiramatsu-san from Google | https://youtu.be/twfkk112VtY |
 | 13:40 - 14:20 | The Challenge of calculating Software Carbon Intensity | ソフトウェアの炭素排出量算出に向けた取組み | Masayuki Terao, Hu Yizhong | https://youtu.be/k9HqJf_dYXU |
 | 14:20 - 15:00 | Unique SDx Initiatives | 独自SDxの取り組み | Akira Sugiyama | https://youtu.be/GbD_6l6kDDU |
-| 15:00 - 15:40 | OpenChain Intro | OpenChainの紹介 | OpenChain Japan Community Members | |
+| 15:00 - 15:40 | OpenChain Intro | OpenChainの紹介 | OpenChain Japan Community Members | https://youtu.be/ovtYkv5r_wQ |
 | 15:40 - 15:45 | LF AI & Data Japan Regional User Group Intro| LF AI & Data Japan Regional User Groupの紹介 | Kosaku Kimura, Fujitsu | |
 | 15:45 - 16:10 | Networking | | | |
 | 16:10 - 16:30 | Rapid Handling of Vulnerabilities in the Supply Chain with SBOM and VEX | Yocto + SBOM + VEXの話 | Yoshihisa Morizumi, Fujitsu | https://youtu.be/WoqBGvYKMlQ |
