@@ -1,0 +1,73 @@
+## 日時/Date
+2025/5/16 (金/Fri)
+
+## 場所/Location
+
+富士通 Yokohama hub F3rdX （横浜三井ビルディング16F）
+
+## 参加費用/Attendee fee
+Free/無料
+
+## 事前登録/Registration
+
+必要（現地参加の場合のみ）/Needed if you atttend in physical
+
+[https://japan-technical-jamboree-episode-2.connpass.com/event/336933/](https://japan-technical-jamboree-episode-2.connpass.com/event/336933/) から登録をお願いします。
+ご入力いただくメールアドレスに対してQRコードを送信しておりますが、届いていない方はご連絡をお願いします
+
+## 現地入場方法ご案内
+
+準備中
+
+### 会場までのアクセス
+
+準備中
+
+---
+
+**本イベントの様子の撮影を実施させていただきます。 本イベントにおいて撮影された撮影物は、広報のために使用、および各種広告媒体へ掲載する場合がございます。**
+
+ご登録いただきました個人情報はイベント運営以外の用途には使用いたしません。
+
+---
+
+## 配信/Web
+
+[http://bit.ly/Jamboree6](http://bit.ly/Jamboree6)
+
+<img src="https://github.com/user-attachments/assets/0e353a67-eded-4156-9552-cf0ed54681b4" width="25%" />
+
+## Agenda
+
+発表登録はこのwikiページに直接記入をお願いいたします
+
+1セッション25分。発表20分、質疑応答5分が目安です。
+
+| Time (JST) | Title | Title-J |Presenter | Note |
+|---:|:---|:---|:---|-----|
+|  9:30 | Door Open | 開場 |  | |
+| 10:00 - 10:15 | Opening Remarks | | | |
+
+## 招待講演
+
+準備中
+
+## デモ展示/ Demo Showcase
+
+出展登録はこのwikiページに直接記入をお願いいたします
+
+| Demo Title | abstract |
+|:---|:---|
+| |  |
+
+## 懇親会/Dinner
+今回は現地募集します！
+
+
+## イベントの紹介
+
+[Japan Technical Jamboree Episode II](https://japan-technical-jamboree-episode-2.github.io/)
+
+## コミュニケーションポータル
+
+[celf-jp Slack](https://celf-jp.slack.com)
