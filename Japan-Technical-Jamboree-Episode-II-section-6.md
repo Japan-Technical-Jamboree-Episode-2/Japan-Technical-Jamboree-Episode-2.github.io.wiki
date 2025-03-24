@@ -12,7 +12,7 @@ Free/無料
 
 必要（現地参加の場合のみ）/Needed if you atttend in physical
 
-[https://japan-technical-jamboree-episode-2.connpass.com/event/336933/](https://japan-technical-jamboree-episode-2.connpass.com/event/336933/) から登録をお願いします。
+[https://japan-technical-jamboree-episode-2.connpass.com/event/350149/](https://japan-technical-jamboree-episode-2.connpass.com/event/350149/) から登録をお願いします。
 ご入力いただくメールアドレスに対してQRコードを送信しておりますが、届いていない方はご連絡をお願いします
 
 ## 現地入場方法ご案内
