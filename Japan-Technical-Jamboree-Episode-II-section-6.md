@@ -50,10 +50,12 @@ Free/無料
 | 10:50am - 11:30am | | | | |
 | 11:30am - 1:00pm | Lunch on your own | | | |
 | 1:00pm - 1:40pm | | | | |
-| 1:40pm - 2:20pm | | | | |
-| 2:20pm - 3:00pm | | | | |
-| 3:00pm - 4:30pm | Status of Embedded Linux | | Tim Bird, Sony | Remote from Nice |
-| 4:30pm - 5:30pm | LTS Study | LTS勉強会 | Hirotaka Motai | |
+| 1:40pm - 2:00pm | Networking | | | |
+| 2:00pm - 3:00pm | Status of Embedded Linux | | Tim Bird, Sony | Remote from Nice |
+| 3:00pm - 3:20pm | Networking | | | |
+| 3:20pm - 4:00pm | | | | |
+| 4:00pm - 4:40pm | | | | |
+| 4:40pm - 5:30pm | LTS Study | LTS勉強会 | Hirotaka Motai | |
 
 ## 招待講演
 
