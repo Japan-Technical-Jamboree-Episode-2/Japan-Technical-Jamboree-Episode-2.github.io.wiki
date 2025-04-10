@@ -46,16 +46,19 @@ Free/無料
 |---:|:---|:---|:---|-----|
 |  9:30am | Door Open | 開場 |  | |
 | 10:00am - 10:10am | Opening Remarks | | | |
-| 10:10am - 10:50am | | | | |
-| 10:50am - 11:30am | | | | |
+| 10:15am - 10:40am | | | | |
+| 10:40am - 11:05am | | | | |
+| 11:05am - 11:30am | | | | |
 | 11:30am - 1:00pm | Lunch on your own | | | |
-| 1:00pm - 1:40pm | | | | |
-| 1:40pm - 2:00pm | Networking | | | |
+| 1:00pm - 1:25pm | | | | |
+| 1:25pm - 1:50pm | | | | |
+| 1:50pm - 2:00pm | Networking | | | |
 | 2:00pm - 3:00pm | Status of Embedded Linux | | Tim Bird, Sony | Remote from Nice |
 | 3:00pm - 3:20pm | Networking | | | |
-| 3:20pm - 4:00pm | | | | |
-| 4:00pm - 4:40pm | | | | |
-| 4:40pm - 5:30pm | LTS Study | LTS勉強会 | Hirotaka Motai | |
+| 3:20pm - 3:45pm | | | | |
+| 3:45pm - 4:10pm | | | | |
+| 4:10pm - 4:50pm | LTS Study | LTS勉強会 | Hirotaka Motai | |
+| 4:50pm - 5:00pm | Closing Remarks | | | |
 
 ## 招待講演
 
