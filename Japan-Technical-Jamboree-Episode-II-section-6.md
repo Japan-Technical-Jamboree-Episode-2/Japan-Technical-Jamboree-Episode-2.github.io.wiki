@@ -31,9 +31,10 @@ Free/無料
 ![image](https://github.com/user-attachments/assets/735b3cd1-2037-42d8-911b-6baf7bd5d9f1)
 
 ### アクセス3 地上～オフィスエントランス
-G階段を上り、信号と橋を渡ったら（160m直進）Yokohama Hubに到着です。
+地上に上がったら160m直進して、横断歩道と築地橋を渡ったらYokohama Hubに到着です。
+（Grow像がビルの目印です。）
 
-![image](https://github.com/user-attachments/assets/fa6cba25-75c5-4990-8eaa-2d12b1d24319)
+![image](https://github.com/user-attachments/assets/6ba4bef7-9e1f-43ce-a7c7-95752b8cc944)
 
 ---
 
