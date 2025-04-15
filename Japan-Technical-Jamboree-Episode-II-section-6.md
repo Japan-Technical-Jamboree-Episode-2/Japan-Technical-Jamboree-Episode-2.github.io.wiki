@@ -3,7 +3,7 @@
 
 ## 場所/Location
 
-富士通 Yokohama hub F3rdX （横浜三井ビルディング16F）
+富士通 Yokohama Hub F3rdX （横浜三井ビルディング16F）
 
 ## 参加費用/Attendee fee
 Free/無料
@@ -18,9 +18,22 @@ Free/無料
 
 準備中
 
-### 会場までのアクセス
+## 会場までのアクセス
 
-準備中
+### アクセス1 各線改札口～横浜駅東口(ポルタ)
+各線改札口から中央通路(B1階)にあるポルタ地下街(そごう横浜店)へ向かう階段を目指し、地下街(B2階)へ下りて下さい。
+
+![image](https://github.com/user-attachments/assets/da91dc19-6cd5-4ab9-a844-bf7165be2dac)
+
+### アクセス2 横浜駅東口(ポルタ地下街)～地上
+横浜駅東口(ポルタ)のB2階に下りましたら、図の経路でG階段を目指し、地上へ上ります。
+
+![image](https://github.com/user-attachments/assets/735b3cd1-2037-42d8-911b-6baf7bd5d9f1)
+
+### アクセス3 地上～オフィスエントランス
+G階段を上り、信号と橋を渡ったら（160m直進）Yokohama Hubに到着です。
+
+![image](https://github.com/user-attachments/assets/fa6cba25-75c5-4990-8eaa-2d12b1d24319)
 
 ---
 
