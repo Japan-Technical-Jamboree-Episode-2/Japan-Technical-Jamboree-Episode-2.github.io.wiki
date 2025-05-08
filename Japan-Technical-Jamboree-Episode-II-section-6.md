@@ -59,25 +59,16 @@ Free/無料
 
 | Time (JST) | Title | Title-J |Presenter | Note |
 |---:|:---|:---|:---|-----|
-|  9:30am | Door Open | 開場 |  | |
-| 10:00am - 10:10am | Opening Remarks | | | |
-| 10:10am - 10:40am | | | | |
-| 10:40am - 11:05am | | | | |
-| 11:05am - 11:30am | | | | |
-| 11:30am - 1:00pm | Lunch on your own | | | |
-| 1:00pm - 1:25pm | | | | |
-| 1:25pm - 1:50pm | | | | |
+| 10:00am | Door Open | 開場 |  | |
+| 1:00pm - 1:10pm | Opening Remarks | | | |
+| 1:10pm - 1:30pm | Report from Shanghai | | Dr. Y (An AGL Member) | |
+| 1:30pm - 1:50pm | | | | |
 | 1:50pm - 2:00pm | Networking | | | |
 | 2:00pm - 3:00pm | Status of Embedded Linux | | Tim Bird, Sony | Remote from Nice, France |
-| 3:00pm - 3:20pm | Networking | | | |
-| 3:20pm - 3:45pm | | | | |
-| 3:45pm - 4:10pm | Automation-SWG (OpenChain Project, Japan-WG) (Intro) | Automation-SWG (OpenChain Project, Japan-WG) の紹介 | Takashi Ninjouji (Honda) | |
+| 3:00pm - 3:30pm | Networking | | | |
+| 3:30pm - 4:10pm | Automation-SWG (OpenChain Project, Japan-WG) (Intro) | Automation-SWG (OpenChain Project, Japan-WG) の紹介 | Takashi Ninjouji (Honda) | |
 | 4:10pm - 4:50pm | LTS Study | LTS勉強会 | Hirotaka Motai | |
 | 4:50pm - 5:00pm | Closing Remarks | | | |
-
-## 招待講演
-
-準備中
 
 ## デモ展示/ Demo Showcase
 
