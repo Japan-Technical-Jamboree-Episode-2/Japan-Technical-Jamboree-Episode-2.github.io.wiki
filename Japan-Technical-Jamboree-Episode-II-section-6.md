@@ -52,17 +52,15 @@ Free/無料
 
 ## Agenda
 
-発表登録はこのwikiページに直接記入をお願いいたします
-発表時間に規定は定めていません。発表の内容に合わせてタイムテーブルの空き枠を調整してください。
-（Short=～10min, Medium=20min, Long=30min～、+質疑応答5minぐらいを目安に）
-
+発表登録はこのWikiページに直接記入をお願いいたします
+発表時間に合わせてタイムテーブルの空き枠を調整してください
 
 | Time (JST) | Title | Title-J |Presenter | Note |
 |---:|:---|:---|:---|-----|
 | 10:00am | Door Open | 開場 |  | |
 | 1:00pm - 1:10pm | Opening Remarks | | | |
 | 1:10pm - 1:30pm | Report from Shanghai | | Dr. Y (An AGL Member) | |
-| 1:30pm - 1:50pm | | | | |
+| 1:30pm - 1:50pm | ★募集中★時間は調整可能です★ | | | |
 | 1:50pm - 2:00pm | Networking | | | |
 | 2:00pm - 3:00pm | Status of Embedded Linux | | Tim Bird, Sony | Remote from Nice, France |
 | 3:00pm - 3:30pm | Networking | | | |
