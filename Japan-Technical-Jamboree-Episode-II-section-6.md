@@ -71,7 +71,7 @@ Free/無料
 | 2:00pm - 3:00pm | Status of Embedded Linux | | Tim Bird, Sony | Remote from Nice, France |
 | 3:00pm - 3:20pm | Networking | | | |
 | 3:20pm - 3:45pm | | | | |
-| 3:45pm - 4:10pm | | | | |
+| 3:45pm - 4:10pm | Automation-SWG (OpenChain Project, Japan-WG) (Intro) | Automation-SWG (OpenChain Project, Japan-WG) の紹介 | Takashi Ninjouji (Honda) | |
 | 4:10pm - 4:50pm | LTS Study | LTS勉強会 | Hirotaka Motai | |
 | 4:50pm - 5:00pm | Closing Remarks | | | |
 
