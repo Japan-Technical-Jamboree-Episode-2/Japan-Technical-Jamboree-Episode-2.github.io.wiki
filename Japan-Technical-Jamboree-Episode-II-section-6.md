@@ -59,8 +59,7 @@ Free/無料
 |---:|:---|:---|:---|-----|
 | 10:00am | Door Open | 開場 |  | |
 | 1:00pm - 1:10pm | Opening Remarks | | Teppei Asaba | |
-| 1:10pm - 1:30pm | AUTO SHANGHAI Report | | Dr. Y (An AGL Member) | |
-| 1:30pm - 1:50pm | ★募集中★時間は調整可能です★ | | | |
+| 1:10pm - 1:50pm | Unconference Time | | Entry from attendee. | |
 | 1:50pm - 2:00pm | Networking | | | |
 | 2:00pm - 3:00pm | Status of Embedded Linux | | Tim Bird, Sony | Remote from Nice, France |
 | 3:00pm - 3:30pm | Networking | | | |
