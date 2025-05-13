@@ -6,7 +6,7 @@
 富士通 Yokohama Hub F3rdX （横浜三井ビルディング16F）
 
 ## 参加費用/Attendee fee
-Free/無料
+無料/Free
 
 ## 事前登録/Registration
 
@@ -14,11 +14,21 @@ Free/無料
 
 [https://japan-technical-jamboree-episode-2.connpass.com/event/350149/](https://japan-technical-jamboree-episode-2.connpass.com/event/350149/) から登録をお願いします。
 
-## 現地入場方法ご案内
+## 現地入場方法ご案内/Participate at venue
 
-準備中
+1. シャトルエレベーターでオフィスロビーのある3Fへ上がってください。
 
-## 会場までのアクセス
+2. 3F受付カウンターのインフォメーションスタッフへJapan Technical Jamboreeへの参加である旨をお伝えください。
+
+3. 受付で発行されるビルカードで中高層用エレベーター用のゲートを通過し16Fへ上がってください。
+
+4. エレベーターホールを出て正面が富士通のフロアとなっており、奥のスペースが会場です。
+
+![image](https://github.com/user-attachments/assets/f4f090f8-6c31-42bf-b48a-9e09da206761)
+
+![image](https://github.com/user-attachments/assets/1dd321b1-f200-46a2-a84a-6d5e808ef271)
+
+## 会場までのアクセス/Access to the venue
 
 ### アクセス1 各線改札口～横浜駅東口(ポルタ)
 各線改札口から中央通路(B1階)にあるポルタ地下街(そごう横浜店)へ向かう階段を目指し、地下街(B2階)へ下りて下さい。
@@ -79,10 +89,10 @@ Free/無料
 今回は現地募集します！
 
 
-## イベントの紹介
+## イベントの紹介/Event introduction
 
 [Japan Technical Jamboree Episode II](https://japan-technical-jamboree-episode-2.github.io/)
 
-## コミュニケーションポータル
+## コミュニケーションポータル/Communication Portal
 
 [celf-jp Slack](https://celf-jp.slack.com)
