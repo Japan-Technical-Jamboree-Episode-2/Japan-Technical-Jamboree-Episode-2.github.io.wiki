@@ -14,20 +14,6 @@
 
 [https://japan-technical-jamboree-episode-2.connpass.com/event/350149/](https://japan-technical-jamboree-episode-2.connpass.com/event/350149/) から登録をお願いします。
 
-## 現地入場方法ご案内/Participate at venue
-
-1. シャトルエレベーターでオフィスロビーのある3Fへ上がってください。
-
-2. 3F受付カウンターのインフォメーションスタッフへJapan Technical Jamboreeへの参加である旨をお伝えください。
-
-3. 受付で発行されるビルカードで中高層用エレベーター用のゲートを通過し16Fへ上がってください。
-
-4. エレベーターホールを出て正面が富士通のフロアとなっており、奥のスペースが会場です。
-
-![image](https://github.com/user-attachments/assets/f4f090f8-6c31-42bf-b48a-9e09da206761)
-
-![image](https://github.com/user-attachments/assets/1dd321b1-f200-46a2-a84a-6d5e808ef271)
-
 ## 会場までのアクセス/Access to the venue
 
 ### アクセス1 各線改札口～横浜駅東口(ポルタ)
@@ -45,6 +31,20 @@
 （Grow像がビルの目印です。）
 
 ![image](https://github.com/user-attachments/assets/6ba4bef7-9e1f-43ce-a7c7-95752b8cc944)
+
+## 現地入場方法ご案内/Participate at venue
+
+1. シャトルエレベーターでオフィスロビーのある3Fへ上がってください。
+
+2. 3F受付カウンターのインフォメーションスタッフへJapan Technical Jamboreeへの参加である旨をお伝えください。
+
+3. 受付で発行されるビルカードで中高層用エレベーター用のゲートを通過し16Fへ上がってください。
+
+4. エレベーターホールを出て正面が富士通のフロアとなっており、奥のスペースが会場です。
+
+![image](https://github.com/user-attachments/assets/f4f090f8-6c31-42bf-b48a-9e09da206761)
+
+![image](https://github.com/user-attachments/assets/1dd321b1-f200-46a2-a84a-6d5e808ef271)
 
 ---
 
