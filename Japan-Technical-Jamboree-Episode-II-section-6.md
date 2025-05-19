@@ -71,7 +71,7 @@
 | 1:00pm - 1:10pm | Opening Remarks | | Teppei Asaba | |
 | 1:10pm - 1:50pm | Unconference Time | アンカンファレンスタイム(当日会場から発表をエントリー) | Entry from attendee. | |
 | 1:50pm - 2:00pm | Networking | | | |
-| 2:00pm - 3:00pm | Status of Embedded Linux | | Tim Bird, Sony | Remote from Nice, France |
+| 2:00pm - 3:00pm | Status of Embedded Linux | | Tim Bird, Sony | Remote from Nice, France, https://youtu.be/om7ObEphym4 |
 | 3:00pm - 3:30pm | Networking | | | |
 | 3:30pm - 4:10pm | Automation-SWG (OpenChain Project, Japan-WG) (Intro) | Automation-SWG (OpenChain Project, Japan-WG) の紹介 | Takashi Ninjouji (Honda) | |
 | 4:10pm - 4:50pm | LTS Study | LTS勉強会 | Hirotaka Motai | |
