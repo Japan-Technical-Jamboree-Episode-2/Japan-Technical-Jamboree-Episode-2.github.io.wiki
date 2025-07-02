@@ -63,17 +63,22 @@
 発表登録はこのWikiページに直接記入をお願いいたします
 発表時間に合わせてタイムテーブルの空き枠を調整してください
 
+
 | Time (JST) | Title | Title-J |Presenter | Note |
 |---:|:---|:---|:---|-----|
-| 10:00am | Door Open | 開場 |  | |
-| 1:00pm - 1:10pm | Opening Remarks | | Teppei Asaba | |
-| 1:10pm - 1:50pm | Unconference Time | アンカンファレンスタイム(当日会場から発表をエントリー) | Entry from attendee. | |
-| 1:50pm - 2:00pm | Networking | | | |
-| 2:00pm - 3:00pm | Status of Embedded Linux | | Tim Bird, Sony | Remote from Nice, France, [Video](https://youtu.be/om7ObEphym4)<br>[Slides](https://github.com/Japan-Technical-Jamboree-Episode-2/Japan-Technical-Jamboree-Episode-2.github.io/blob/main/slides/20250516/JJ2-6-Status-of-Embedded-Linux-2025-05.pdf)|
-| 3:00pm - 3:30pm | Networking | | | |
-| 3:30pm - 4:10pm | Automation-SWG (OpenChain Project, Japan-WG) (Intro) | Automation-SWG (OpenChain Project, Japan-WG) の紹介 | Takashi Ninjouji (Honda) | |
-| 4:10pm - 4:50pm | LTS Study | LTS勉強会 | Hirotaka Motai | |
-| 4:50pm - 5:00pm | Closing Remarks | | Teppei Asaba | |
+|  9:30 | Door Open | 開場 |  | |
+| 10:00 - 10:15 | Opening Remarks | | | |
+| 10:15 - 11:30 | Status of Embedded Linux | | Tim Bird, Sony | Remote |
+| 11:30 - 13:00 | Lunch on your own | | | |
+| 13:00 - 13:40 |  | |  | |
+| 13:40 - 14:20 |  | |  | |
+| 14:20 - 15:00 | Open Source Summit North-America, Europe Report | | 登壇者募集 | |
+| 15:00 - 15:30 | Networking | |  | |
+| 15:30 - 16:10 |  |  | | |
+| 16:10 - 16:30 |  |  | | |
+| 16:30 - 16:50 |  |  | | |
+| 16:50 - 17:30 | LTS Study | LTS勉強会 | Hirotaka Motai | |
+
 
 ## デモ展示/ Demo Showcase
 
