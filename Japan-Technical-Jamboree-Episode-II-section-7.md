@@ -70,12 +70,12 @@
 | 10:00 - 10:15 | Opening Remarks | | | |
 | 10:15 - 11:30 | Status of Embedded Linux | | Tim Bird, Sony | Remote |
 | 11:30 - 13:00 | Lunch on your own | | | |
-| 13:00 - 13:40 |  | |  | |
+| 13:00 - 13:40 | Report: DebConf25 and ESSTRA session Brest, France | DebConf25の話、特にESSTRAのセッションを中心に | やまねひでき, SIOS Technology, Inc. / Debian Project |  | |
 | 13:40 - 14:20 |  | |  | |
 | 14:20 - 14:40 | Report: Open Source Summit North-America | ← | 登壇者募集 | |
 | 14:40 - 15:00 | Report: Open Source Summit Europe | ← | Akihiko Takahashi, Fujitsu| 他の方もいらっしゃいましたら合同という形で調整とさせてください。 |
 | 15:00 - 15:30 | Networking | |  | |
-| 15:30 - 16:10 |  |  | | |
+| 15:30 - 16:10 |  | | |
 | 16:10 - 16:30 | QEMU And Test | QEMU とテスト(仮） | Tomohisa Mashiko, Igel| タイトルが決まったら更新します。|
 | 16:30 - 16:50 |  |  | | |
 | 16:50 - 17:30 | LTS Study | LTS勉強会 | Hirotaka Motai | |
