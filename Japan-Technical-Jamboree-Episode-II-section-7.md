@@ -5,6 +5,9 @@
 
 [JR川崎タワー (Fujitsu Uvance Kawasaki Tower)](https://japan-technical-jamboree-episode-2.github.io/hosted-event/site/fujitsu-kawasaki.html) 26F
 
+Uvance Innovation Studio
+https://fj-uis.notion.site/Uvance-Innovation-Studio-21a9d1c6096b809b931acbf36a7e0eea
+
 ## 参加費用/Attendee fee
 無料/Free
 
