@@ -3,7 +3,7 @@
 
 ## 場所/Location
 
-富士通 Yokohama Hub F3rdX （横浜三井ビルディング16F）
+[JR川崎タワー (Fujitsu Uvance Kawasaki Tower)](https://japan-technical-jamboree-episode-2.github.io/hosted-event/site/fujitsu-kawasaki.html) 26F
 
 ## 参加費用/Attendee fee
 無料/Free
@@ -16,35 +16,39 @@
 
 ## 会場までのアクセス/Access to the venue
 
-### アクセス1 各線改札口～横浜駅東口(ポルタ)
-各線改札口から中央通路(B1階)にあるポルタ地下街(そごう横浜店)へ向かう階段を目指し、地下街(B2階)へ下りて下さい。
+**1. 川崎駅から川崎タワーまでの道のりは下記の通りです。下記図に従い川崎タワーまでお越しください。**
 
-![image](https://github.com/user-attachments/assets/da91dc19-6cd5-4ab9-a844-bf7165be2dac)
+![image](https://github.com/user-attachments/assets/9f5a4e60-d518-4f6d-8265-797b2d3e0a1a)
 
-### アクセス2 横浜駅東口(ポルタ地下街)～地上
-横浜駅東口(ポルタ)のB2階に下りましたら、図の経路でG階段を目指し、地上へ上ります。
+**2. フラッパーゲートの一番奥のゲート（図の赤丸で囲んだQRコード用ゲート）から入場してください。**
 
-![image](https://github.com/user-attachments/assets/735b3cd1-2037-42d8-911b-6baf7bd5d9f1)
+※赤枠以外のゲートはQRコード非対応ですのでご注意ください。
 
-### アクセス3 地上～オフィスエントランス
-地上に上がったら160m直進して、横断歩道と築地橋を渡ったらYokohama Hubに到着です。
-（Grow像がビルの目印です。）
+<img src="https://github.com/ito-yu1/practice-git/blob/master/images/hall.png" width="500">
 
-![image](https://github.com/user-attachments/assets/6ba4bef7-9e1f-43ce-a7c7-95752b8cc944)
+**3. ゲートを通過後、正面のエレベーターホールから26Fに移動してください。**
 
-## 現地入場方法ご案内/Participate at venue
+※エレベーターホールが3カ所あります。他のエレベーターホールからは26Fにはアクセスできませんのでご注意ください。
 
-1. シャトルエレベーターでオフィスロビーのある3Fへ上がってください。
+<img src="https://github.com/ito-yu1/practice-git/blob/master/images/elevator.jpg" width="500">
 
-2. 3F受付カウンターのインフォメーションスタッフへJapan Technical Jamboreeへの参加である旨をお伝えください。
+**4. 26Fに到着したら、セキュリティドアがあります。スタッフが内側からドアを開けますのでお待ちください。**
 
-3. 受付で発行されるビルカードで中高層用エレベーター用のゲートを通過し16Fへ上がってください。
+※このドアはQRコードで解錠できません。
+スタッフ不在の場合は、お手数ですがSlackにてご連絡ください。
 
-4. エレベーターホールを出て正面が富士通のフロアとなっており、奥のスペースが会場です。
+<img src="https://github.com/ito-yu1/practice-git/blob/master/images/26f.jpg" width="500">
 
-![image](https://github.com/user-attachments/assets/f4f090f8-6c31-42bf-b48a-9e09da206761)
+**5. 26F 到着後にイベントカードをお渡しします。イベント中はカードを身に着けるようご協力お願いいたします。**
 
-![image](https://github.com/user-attachments/assets/1dd321b1-f200-46a2-a84a-6d5e808ef271)
+* 必要な場所以外に入室しないでください
+* 必要な情報以外の閲覧、アクセスしないでください
+* カード紛失時は速やかにスタッフにご連絡をお願いします
+* カードは常に見えやすい位置に着用してください
+* カードの第三者への貸出はしないでください
+* カード返却の為、お帰りの際はお近くのスタッフへお声がけ下さい
+
+当日に何かありましたらSlackのチャンネルまでご連絡ください。
 
 ---
 
