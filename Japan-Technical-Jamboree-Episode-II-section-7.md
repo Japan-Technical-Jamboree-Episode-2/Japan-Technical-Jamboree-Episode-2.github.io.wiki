@@ -77,7 +77,7 @@ https://fj-uis.notion.site/Uvance-Innovation-Studio-21a9d1c6096b809b931acbf36a7e
 | 10:15 - 11:30 | Status of Embedded Linux | | Tim Bird, Sony | Remote |
 | 11:30 - 13:00 | Lunch on your own | | | |
 | 13:00 - 13:40 | Report: DebConf25 and ESSTRA session Brest, France | DebConf25の話、特にESSTRAのセッションを中心に | やまねひでき, SIOS Technology, Inc. / Debian Project |  | |
-| 13:40 - 14:20 | Report: COSCUP 2025  | ← | TOKITA Hiroshi, et al. | 行った人は是非一緒に登壇を |
+| 13:40 - 14:20 | Report: COSCUP 2025  | ← | TOKITA Hiroshi, Masafumi Ohta, et al. | 行った人は是非一緒に登壇を |
 | 14:20 - 14:40 | Report: Open Source Summit North-America | ← | 登壇者募集 | |
 | 14:40 - 15:00 | Report: Open Source Summit Europe | ← | Akihiko Takahashi, Fujitsu| 他の方もいらっしゃいましたら合同という形で調整とさせてください。 |
 | 15:00 - 15:30 | Networking | |  | |
