@@ -84,7 +84,7 @@ https://fj-uis.notion.site/Uvance-Innovation-Studio-21a9d1c6096b809b931acbf36a7e
 | 14:40 - 15:00 | Report: Open Source Summit Europe | ← | Akihiko Takahashi, Fujitsu| 他の方もいらっしゃいましたら合同という形で調整とさせてください。 |
 | 15:00 - 15:30 | Networking | |  | |
 | 15:30 - 16:10 |  | | |
-| 16:10 - 16:30 | QEMU And Test | QEMU とテスト(仮） | Tomohisa Mashiko, Igel| タイトルが決まったら更新します。|
+| 16:10 - 16:30 |  | | |
 | 16:30 - 16:50 |  |  | | |
 | 16:50 - 17:30 | LTS Study | LTS勉強会 | Hirotaka Motai | |
 
