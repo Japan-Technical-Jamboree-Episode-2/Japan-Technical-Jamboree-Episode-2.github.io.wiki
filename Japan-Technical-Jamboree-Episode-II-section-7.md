@@ -86,7 +86,7 @@ https://fj-uis.notion.site/Uvance-Innovation-Studio-21a9d1c6096b809b931acbf36a7e
 | 15:30 - 16:10 | Introduction to EMBA |EMBAの紹介 |Yosuke Hirano, Renesas Electronics Corporation |
 | 16:10 - 16:30 |  | | |
 | 16:30 - 16:50 |  |  | | |
-| 16:50 - 17:30 | LTS Study | LTS勉強会 | Hirotaka Motai | |
+| 16:50 - 17:30 | LTS Study (Case Study) | LTS勉強会 (事例紹介) | Hirotaka Motai, Kunihiko Hayashi | |
 
 
 ## デモ展示/ Demo Showcase
