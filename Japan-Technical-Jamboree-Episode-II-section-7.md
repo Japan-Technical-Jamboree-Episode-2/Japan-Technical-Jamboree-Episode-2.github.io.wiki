@@ -77,17 +77,16 @@ https://fj-uis.notion.site/Uvance-Innovation-Studio-21a9d1c6096b809b931acbf36a7e
 |  9:30 | Door Open | 開場 |  | |
 | 10:00 - 10:15 | Opening Remarks | | | |
 | 10:15 - 11:30 | Status of Embedded Linux | | Tim Bird, Sony | Remote |
-| 11:30 - 13:00 | Lunch on your own | | | |
-| 13:00 - 13:40 | Report: DebConf25 and ESSTRA session Brest, France | DebConf25の話、特にESSTRAのセッションを中心に | やまねひでき, SIOS Technology, Inc. / Debian Project |  | |
-| 13:40 - 14:20 | Report: COSCUP 2025  | ← | TOKITA Hiroshi, Masafumi Ohta, et al. | 行った人は是非一緒に登壇を |
-| 14:20 - 14:40 | Report: Open Source Summit North-America | ← | 登壇者募集 | |
-| 14:40 - 15:00 | Report: Open Source Summit Europe | ← | Akihiko Takahashi, Fujitsu| 他の方もいらっしゃいましたら合同という形で調整とさせてください。 |
-| 15:00 - 15:30 | Networking | |  | |
-| 15:30 - 16:10 | Introduction to EMBA |EMBAの紹介 |Yosuke Hirano, Renesas Electronics Corporation |
-| 16:10 - 16:30 |  | | |
-| 16:30 - 16:50 |  |  | | |
-| 16:50 - 17:30 | LTS Study (Case Study) | LTS勉強会 (事例紹介) | Hirotaka Motai, Kunihiko Hayashi | |
-
+| 11:30 - 13:10 | Lunch on your own | | | |
+| 13:10 - 13:50 | Report: DebConf25 and ESSTRA session Brest, France | DebConf25の話、特にESSTRAのセッションを中心に | やまねひでき, SIOS Technology, Inc. / Debian Project |  | |
+| 13:50 - 14:30 | Report: COSCUP 2025  | ← | TOKITA Hiroshi, Masafumi Ohta, et al. | 行った人は是非一緒に登壇を |
+| 14:30 - 15:00 | Networking | |  | |
+| 15:00 - 15:20 | Report: Open Source Summit North-America | ← | 登壇者募集 | |
+| 15:20 - 15:40 | Report: Open Source Summit Europe | ← | Akihiko Takahashi, Fujitsu| 他の方もいらっしゃいましたら合同という形で調整とさせてください。 |
+| 15:40 - 15:50 | Networking | |  | |
+| 15:50 - 16:30 | Introduction to EMBA |EMBAの紹介 |Yosuke Hirano, Renesas Electronics Corporation |
+| 16:30 - 17:10 | LTS Study (Case Study) | LTS勉強会 (事例紹介) | Hirotaka Motai, Kunihiko Hayashi | |
+| 17:10 - 17:15 | LF Community Days | 告知 | Hiroyuki Ishii, Linux Foundation Japan Evangelist | |
 
 ## デモ展示/ Demo Showcase
 
