@@ -106,4 +106,4 @@ https://fj-uis.notion.site/Uvance-Innovation-Studio-21a9d1c6096b809b931acbf36a7e
 
 ## コミュニケーションポータル/Communication Portal
 
-[celf-jp Slack](https://celf-jp.slack.com)
+[Slack #ext-guest-jamboree](https://app.slack.com/client/E02TC33FG03/C065535B882)
