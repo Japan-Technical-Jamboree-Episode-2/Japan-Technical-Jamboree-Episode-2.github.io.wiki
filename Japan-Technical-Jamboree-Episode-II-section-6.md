@@ -73,8 +73,8 @@
 | 1:50pm - 2:00pm | Networking | | | |
 | 2:00pm - 3:00pm | Status of Embedded Linux | | Tim Bird, Sony | Remote from Nice, France, [Video](https://youtu.be/om7ObEphym4)<br>[Slides](https://github.com/Japan-Technical-Jamboree-Episode-2/Japan-Technical-Jamboree-Episode-2.github.io/blob/main/slides/20250516/JJ2-6-Status-of-Embedded-Linux-2025-05.pdf)|
 | 3:00pm - 3:30pm | Networking | | | |
-| 3:30pm - 4:10pm | Automation-SWG (OpenChain Project, Japan-WG) (Intro) | Automation-SWG (OpenChain Project, Japan-WG) の紹介 | Takashi Ninjouji (Honda) | |
-| 4:10pm - 4:50pm | LTS Study | LTS勉強会 | Hirotaka Motai | |
+| 3:30pm - 4:10pm | Automation-SWG (OpenChain Project, Japan-WG) (Intro) | Automation-SWG (OpenChain Project, Japan-WG) の紹介 | Takashi Ninjouji (Honda) | https://youtu.be/MBDwkuC9_aE |
+| 4:10pm - 4:50pm | LTS Study | LTS勉強会 | Hirotaka Motai | https://youtu.be/w_boUNOxYCI |
 | 4:50pm - 5:00pm | Closing Remarks | | Teppei Asaba | |
 
 ## デモ展示/ Demo Showcase
