@@ -84,7 +84,7 @@ https://fj-uis.notion.site/Uvance-Innovation-Studio-21a9d1c6096b809b931acbf36a7e
 | 15:00 - 15:20 | Report: Open Source Summit North-America | ← | 登壇者募集 | |
 | 15:20 - 15:40 | Report: Open Source Summit Europe | ← | Akihiko Takahashi, Fujitsu| 他の方もいらっしゃいましたら合同という形で調整とさせてください。 https://youtu.be/TQfxLmisTTI |
 | 15:40 - 15:50 | Networking | |  | |
-| 15:50 - 16:30 | Introduction to EMBA |EMBAを使ってみました | Yosuke Hirano, Renesas Electronics Corporation | 脆弱性解析とSBOM生成を行うツールについて発表します https://youtu.be/kTiNR84ZhPI |
+| 15:50 - 16:30 | Introduction to EMBA |EMBAを使ってみました | Yosuke Hirano, Renesas Electronics Corporation | 脆弱性解析とSBOM生成を行うツールについて発表します https://youtu.be/kTiNR84ZhPI <br>[Slides](https://github.com/moonkick64/presentation/blob/main/Japan-Technical-Jamboree-Episode-II-section-7/EMBA-introduction.pdf) |
 | 16:30 - 17:10 | LTS Study (Case Study) | LTS勉強会 (事例紹介) | Hirotaka Motai, Kunihiko Hayashi | https://youtu.be/Em7IAIN-4KY |
 | 17:10 - 17:15 | Announcement of LF Japan Community Days | LF Japan Community Daysの告知 | Hiroyuki Ishii, Linux Foundation Japan Evangelist | https://youtu.be/CqhUanEDRSI |
 
