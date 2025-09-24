@@ -88,4 +88,4 @@
 
 ## コミュニケーションポータル/Communication Portal
 
-[celf-jp Slack](https://celf-jp.slack.com)
+[Slack #ext-guest-jamboree](https://app.slack.com/client/E02TC33FG03/C065535B882)
