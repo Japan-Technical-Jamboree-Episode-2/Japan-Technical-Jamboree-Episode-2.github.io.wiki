@@ -69,6 +69,7 @@
 | 9:30am | Door Open | 開場 |  | |
 | 10:00pm - 10:10pm | Opening Remarks | | Teppei Asaba | |
 
+## デモ展示/ Demo Showcase
 
 出展登録はこのwikiページに直接記入をお願いいたします
 
@@ -77,8 +78,8 @@
 | |  |
 
 ## 懇親会/Dinner
-今回は現地募集します！
-
+現地募集します！
+上田さんの写真展 12月2日～8日まで東神奈川
 
 ## イベントの紹介/Event introduction
 
