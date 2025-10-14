@@ -55,8 +55,9 @@
 ---
 
 ## 配信/Web
+[https://bit.ly/JTJamboree8](https://bit.ly/JTJamboree8)
 
-<img width="2000" height="2000" alt="bit ly_jamboree8" src="https://github.com/user-attachments/assets/a7a66d71-fe95-4097-8572-3d76a4181321" />
+<img src="https://github.com/user-attachments/assets/a7a66d71-fe95-4097-8572-3d76a4181321" width="25%" />
 
 
 ## Agenda
@@ -79,8 +80,6 @@
 
 ## 懇親会/Dinner
 現地募集します！
-
-上田さんの写真展 12月2日～8日まで東神奈川
 
 ## イベントの紹介/Event introduction
 
