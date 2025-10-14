@@ -56,7 +56,7 @@
 
 ## 配信/Web
 
-
+<img width="2000" height="2000" alt="bit ly_jamboree8" src="https://github.com/user-attachments/assets/a7a66d71-fe95-4097-8572-3d76a4181321" />
 
 
 ## Agenda
