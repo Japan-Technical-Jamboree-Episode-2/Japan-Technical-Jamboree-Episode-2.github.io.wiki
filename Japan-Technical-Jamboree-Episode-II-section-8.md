@@ -55,7 +55,7 @@
 ---
 
 ## 配信/Web
-[https://bit.ly/JTJamboree8](https://bit.ly/JTJamboree8)
+
 
 <img src="https://github.com/user-attachments/assets/a7a66d71-fe95-4097-8572-3d76a4181321" width="25%" />
 
