@@ -69,6 +69,17 @@
 |---:|:---|:---|:---|-----|
 | 9:30am | Door Open | 開場 |  | |
 | 10:00pm - 10:10pm | Opening Remarks | | Teppei Asaba | |
+| 10:10pm - 11:00pm | TBA | | Walt Miner | |
+| 11:00pm - 11:30pm | Open Slot | |  | |
+| 11:30pm - 13:00pm | Lunch | |  | |
+| 13:00pm - 13:30pm | Open Slot | |  | |
+| 13:30pm - 14:00pm | Open Slot | |  | |
+| 14:00pm - 14:15pm | Break | |  | |
+| 14:15pm - 14:45pm | Open Slot | |  | |
+| 14:45pm - 15:15pm | Open Slot | |  | |
+| 15:15pm - 15:30pm | Break | |  | |
+| 15:30pm - 16:00pm | Open Slot | |  | |
+| 16:00pm - 17:30pm | LTS勉強会 | | Hirotaka Motai | |
 
 ## デモ展示/ Demo Showcase
 
