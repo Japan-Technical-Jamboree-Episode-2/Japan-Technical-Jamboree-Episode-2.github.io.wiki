@@ -68,18 +68,16 @@
 | Time (JST) | Title | Title-J |Presenter | Note |
 |---:|:---|:---|:---|-----|
 | 9:30am | Door Open | 開場 |  | |
-| 10:00pm - 10:10pm | Opening Remarks | | Teppei Asaba | |
-| 10:10pm - 11:00pm | TBA | | Walt Miner | |
+| 10:00pm - 10:10pm | Opening Remarks | 朝の会 | Teppei Asaba | |
+| 10:10pm - 11:00pm | TBA | TBA | Walt Miner | |
 | 11:00pm - 11:30pm | Open Slot | |  | |
 | 11:30pm - 13:00pm | Lunch | |  | |
-| 13:00pm - 13:30pm | Open Slot | |  | |
-| 13:30pm - 14:00pm | Open Slot | |  | |
+| 13:00pm - 14:00pm | LTS study | LTS勉強会　| Hirotaka Motai | |
 | 14:00pm - 14:15pm | Break | |  | |
 | 14:15pm - 14:35pm | Open Slot | |  | |
 | 14:35pm - 15:15pm | [Comparison and Proposal of Vulnerability Management Approaches in Yocto-Based Linux for the CRA](https://ossjapan2025.sched.com/event/29Fpd/comparison-and-proposal-of-vulnerability-management-approaches-in-yocto-based-linux-for-the-cra-akihiko-takahashi-fujitsu-limited?iframe=no&w=100%&sidebar=yes&bg=no) | CRA法案対応にむけたYoctoを用いた脆弱性管理方法の紹介(OSSJ2025のショートver)とOSSJ2025の想定QA洗い出し | Akihiko Takahashi | |
-| 15:15pm - 15:30pm | Break | |  | |
-| 15:30pm - 16:00pm | Open Slot | |  | |
-| 16:00pm - 17:30pm | LTS勉強会 | | Hirotaka Motai | |
+| 15:15pm - 15:30pm | Closing | 帰りの会　| Teppei Asaba | |
+| 15:30pm - 18:00pm | 東神奈川ツアー | |  | |
 
 ## デモ展示/ Demo Showcase
 
