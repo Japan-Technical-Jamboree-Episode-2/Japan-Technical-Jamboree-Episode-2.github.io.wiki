@@ -75,8 +75,8 @@
 | 13:00pm - 13:30pm | Open Slot | |  | |
 | 13:30pm - 14:00pm | Open Slot | |  | |
 | 14:00pm - 14:15pm | Break | |  | |
-| 14:15pm - 14:45pm | Open Slot | |  | |
-| 14:45pm - 15:15pm | Open Slot | |  | |
+| 14:15pm - 14:35pm | Open Slot | |  | |
+| 14:35pm - 15:15pm | CRA法案対応にむけたYoctoを用いた脆弱性管理の検討 | | Akihiko Takahashi | |
 | 15:15pm - 15:30pm | Break | |  | |
 | 15:30pm - 16:00pm | Open Slot | |  | |
 | 16:00pm - 17:30pm | LTS勉強会 | | Hirotaka Motai | |
