@@ -76,7 +76,7 @@
 | 13:30pm - 14:00pm | Open Slot | |  | |
 | 14:00pm - 14:15pm | Break | |  | |
 | 14:15pm - 14:35pm | Open Slot | |  | |
-| 14:35pm - 15:15pm | [Comparison and Proposal of Vulnerability Management Approaches in Yocto-Based Linux for the CRA](https://ossjapan2025.sched.com/event/29Fpd/comparison-and-proposal-of-vulnerability-management-approaches-in-yocto-based-linux-for-the-cra-akihiko-takahashi-fujitsu-limited?iframe=no&w=100%&sidebar=yes&bg=no) | CRA法案対応にむけたYoctoを用いた脆弱性管理方法の紹介とOSSJ2025の想定QA洗い出し | Akihiko Takahashi | |
+| 14:35pm - 15:15pm | [Comparison and Proposal of Vulnerability Management Approaches in Yocto-Based Linux for the CRA](https://ossjapan2025.sched.com/event/29Fpd/comparison-and-proposal-of-vulnerability-management-approaches-in-yocto-based-linux-for-the-cra-akihiko-takahashi-fujitsu-limited?iframe=no&w=100%&sidebar=yes&bg=no) | CRA法案対応にむけたYoctoを用いた脆弱性管理方法の紹介(OSSJ2025のショートver)とOSSJ2025の想定QA洗い出し | Akihiko Takahashi | |
 | 15:15pm - 15:30pm | Break | |  | |
 | 15:30pm - 16:00pm | Open Slot | |  | |
 | 16:00pm - 17:30pm | LTS勉強会 | | Hirotaka Motai | |
