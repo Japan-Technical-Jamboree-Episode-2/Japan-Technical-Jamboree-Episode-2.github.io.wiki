@@ -67,17 +67,16 @@
 
 | Time (JST) | Title | Title-J |Presenter | Note |
 |---:|:---|:---|:---|-----|
-| 9:30am | Door Open | 開場 |  | |
-| 10:00pm - 10:10pm | Opening Remarks | 朝の会 | Teppei Asaba | |
-| 10:10pm - 11:00pm | TBA | TBA | Walt Miner | |
-| 11:00pm - 11:30pm | Open Slot | |  | |
-| 11:30pm - 13:00pm | Lunch | |  | |
-| 13:00pm - 13:20pm | Open Slot | |  | |
-| 13:20pm - 14:00pm | [Comparison and Proposal of Vulnerability Management Approaches in Yocto-Based Linux for the CRA](https://ossjapan2025.sched.com/event/29Fpd/comparison-and-proposal-of-vulnerability-management-approaches-in-yocto-based-linux-for-the-cra-akihiko-takahashi-fujitsu-limited?iframe=no&w=100%&sidebar=yes&bg=no) | CRA法案対応にむけたYoctoを用いた脆弱性管理方法の紹介(OSSJ2025のショートver)とOSSJ2025の想定QA洗い出し | Akihiko Takahashi | |
-| 14:00pm - 14:15pm | Break | |  | |
-| 14:15pm - 15:15pm | LTS study | LTS勉強会　| Hirotaka Motai | |
-| 15:15pm - 15:30pm | Closing | 帰りの会　| Teppei Asaba | |
-| 15:30pm - 18:00pm | 東神奈川ツアー | |  | |
+| 9:30 am | Door Open | 開場 |  | |
+| 10:00 am - 10:10 am | Opening Remarks | 朝の会 | Teppei Asaba | |
+| 10:10 am - 11:00 am | TBA | TBA | Walt Miner | |
+| 11:00 am - 11:30 am | Open Slot | |  | |
+| 11:30 am - 1:00 pm | Lunch | |  | |
+| 1:00 pm - 1:30 pm | Open Slot | |  | |
+| 1:30 pm - 2:00 pm | [Comparison and Proposal of Vulnerability Management Approaches in Yocto-Based Linux for the CRA](https://ossjapan2025.sched.com/event/29Fpd/comparison-and-proposal-of-vulnerability-management-approaches-in-yocto-based-linux-for-the-cra-akihiko-takahashi-fujitsu-limited?iframe=no&w=100%&sidebar=yes&bg=no) | CRA法案対応にむけたYoctoを用いた脆弱性管理方法の紹介(OSSJ2025のショートver)とOSSJ2025の想定QA洗い出し | Akihiko Takahashi | |
+| 2:00 pm - 3:00 pm | LTS study | LTS勉強会　| Hirotaka Motai | |
+| 3:00 pm - 5:00 pm | Special Content In-Person | 会場のみの特別コンテンツを視聴します | Teppei Asaba | |
+| 5:00 pm - 7:00 pm | Activity: SATORU UEDA Photo Exhibition Tour at Higashikanagawa | 「上田 理」写真展ツアー at 東神奈川 |  | |
 
 ## デモ展示/ Demo Showcase
 
