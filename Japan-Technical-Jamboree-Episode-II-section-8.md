@@ -1,4 +1,4 @@
-![alt](url)## 日時/Date
+## 日時/Date
 2025/12/4 (木/Thu)
 
 ## 場所/Location
