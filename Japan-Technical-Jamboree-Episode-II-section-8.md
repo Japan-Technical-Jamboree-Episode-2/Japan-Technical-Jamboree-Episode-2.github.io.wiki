@@ -69,7 +69,7 @@
 |---:|:---|:---|:---|-----|
 | 9:30 am | Door Open | 開場 |  | |
 | 10:00 am - 10:10 am | Opening Remarks | 朝の会 | Teppei Asaba | |
-| 10:10 am - 11:00 am | TBA | TBA | Walt Miner | |
+| 10:10 am - 11:00 am | Status of Embedded Linux | Embedded Linuxの状況 | Walt Miner | |
 | 11:00 am - 11:30 am | LTS study | LTS勉強会　| Hirotaka Motai | |
 | 11:30 am - 11:45 am | LF Japan Community Days Osaka Report | LF Japan Community Days 大阪 レポート | Hirotaka Motai and Friends | |
 | 11:45 am - 1:00 pm | Lunch | |  | |
