@@ -73,7 +73,7 @@
 | 11:00 am - 11:30 am | LTS study | LTS勉強会　| Hirotaka Motai | |
 | 11:30 am - 11:45 am | LF Japan Community Days Osaka Report | LF Japan Community Days 大阪 レポート | Hirotaka Motai and Friends | |
 | 11:45 am - 1:00 pm | Lunch | |  | |
-| 1:00 pm - 2:00 pm | InnerSource Summit Report | 行けばよかった！InnerSource Summitワールドツアーレポート | Kengo Ibe & Shingo Oidate, Mitsubishi Electronics, Yoshitake Kobayashi, Toshiba | |
+| 1:00 pm - 2:00 pm | InnerSource Summit Report | 行けばよかった！InnerSource Summitワールドツアーレポート | Kengo Ibe & Shingo Oidate, Mitsubishi Electronics, Yoshitake Kobayashi, Toshiba | [Driving InnerSource Way](https://speakerdeck.com/ystk/driving-innersource-way-in-the-enterprise) |
 | 2:00 pm - 2:40 pm | [Comparison and Proposal of Vulnerability Management Approaches in Yocto-Based Linux for the CRA](https://ossjapan2025.sched.com/event/29Fpd/comparison-and-proposal-of-vulnerability-management-approaches-in-yocto-based-linux-for-the-cra-akihiko-takahashi-fujitsu-limited?iframe=no&w=100%&sidebar=yes&bg=no) | CRA法案対応にむけたYoctoを用いた脆弱性管理方法の紹介(OSSJ2025 先行公開ver) | Akihiko Takahashi, FUjitsu | 最後にOSSJ2025の想定QA洗い出しのお時間をいただきます。 |
 | 2:40 pm - 2:50 pm | Break | | | |
 | 2:50 pm - 5:00 pm | (In-Person Only)<br>Special Viewing: Honoring Satoru Ueda’s Legacy | (会場のみ)<br>故・上田 理氏を偲ぶ特別講演視聴 | Satoru Ueda | In memory of Satoru Ueda, founder of the Japan Technical Jamboree, we will exclusively view his final lecture at the venue. This session offers a chance to reflect on his remarkable contributions to the technical community and revisit the vision and passion that shaped his work.<br>Japan Technical Jamboreeの創始者である故・上田 理氏の功績を讃え、氏の最終講義とも言える貴重な講演を会場限定で視聴します。技術コミュニティへの深い貢献を振り返りながら、その思想と情熱に触れる機会です。 |
