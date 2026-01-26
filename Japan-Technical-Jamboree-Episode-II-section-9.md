@@ -62,9 +62,7 @@ https://fj-uis.notion.site/Uvance-Innovation-Studio-21a9d1c6096b809b931acbf36a7e
 
 ## 配信/Web
 
-[https://bit.ly/JTJamboree7](https://bit.ly/JTJamboree7)
-
-<img src="https://github.com/user-attachments/assets/d6096b80-e6d2-45dd-b27d-b2efa30fcc2c" width="25%" />
+準備中
 
 ## Agenda
 
