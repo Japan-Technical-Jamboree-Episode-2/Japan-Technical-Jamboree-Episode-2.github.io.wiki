@@ -64,6 +64,8 @@ https://fj-uis.notion.site/Uvance-Innovation-Studio-21a9d1c6096b809b931acbf36a7e
 
 準備中
 
+<img width="128" height="137" alt="aa23b9b2da0ba4439fe2801842ad888b" src="https://github.com/user-attachments/assets/2d20269c-c5d4-411f-bf2c-750ed800702b" />
+
 ## Agenda
 
 発表登録はこのWikiページに直接記入をお願いいたします
