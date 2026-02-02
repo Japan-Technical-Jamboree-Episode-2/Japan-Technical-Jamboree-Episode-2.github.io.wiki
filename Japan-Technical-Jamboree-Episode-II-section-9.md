@@ -73,8 +73,8 @@ https://fj-uis.notion.site/Uvance-Innovation-Studio-21a9d1c6096b809b931acbf36a7e
 
 | Time (JST) | Title | Title-J |Presenter | Note |
 |---:|:---|:---|:---|-----|
-|  9:30 | Door Open | 開場 |  | |
-| 10:00 - 10:15 | Opening Remarks | | | |
+| 10:00 | Door Open | 開場 |  | |
+| 10:15 - 10:30 | Opening Remarks | | | |
 | 10:30 - 11:30 | Status of Embedded Linux | | Walt Miner, Linux Foundation | Remote, https://youtu.be/_CKfsqejHaM |
 | 11:30 - 13:10 | Lunch on your own | | | |
 | 13:10 - 14:30 |  |  |  |
