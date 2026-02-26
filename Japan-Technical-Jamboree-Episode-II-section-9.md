@@ -71,13 +71,15 @@ https://fj-uis.notion.site/Uvance-Innovation-Studio-21a9d1c6096b809b931acbf36a7e
 発表時間に合わせてタイムテーブルの空き枠を調整してください
 
 
+
 | Time (JST) | Title | Title-J |Presenter | Note |
 |---:|:---|:---|:---|-----|
 | 10:00 | Door Open | 開場 |  | |
 | 10:15 - 10:30 | Opening Remarks | | | |
 | 10:30 - 11:30 | Status of Embedded Linux | | Walt Miner, Linux Foundation | |
 | 11:30 - 13:10 | Lunch on your own | | | |
-| 13:10 - 14:30 |  |  |  |
+| 13:10 - 14:00 |  |  |  |
+| 14:00 - 14:30 | Embedded World Report |  |  |
 | 14:30 - 15:00 | Networking | |  | |
 | 15:00 - 17:00 |  |  |  |
 
@@ -88,7 +90,7 @@ https://fj-uis.notion.site/Uvance-Innovation-Studio-21a9d1c6096b809b931acbf36a7e
 
 | Demo Title | abstract |
 |:---|:---|
-| |  |
+| 最新 AGL-SoDeV デモ | AGLの新しいSoDeVプラットフォームの紹介 |
 
 ## 懇親会/Dinner
 今回は現地募集します！
