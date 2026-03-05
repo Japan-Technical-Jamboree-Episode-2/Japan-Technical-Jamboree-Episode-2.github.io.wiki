@@ -78,8 +78,8 @@ https://fj-uis.notion.site/Uvance-Innovation-Studio-21a9d1c6096b809b931acbf36a7e
 | 10:15 - 10:30 | Opening Remarks | | | |
 | 10:30 - 11:30 | Status of Embedded Linux | | Walt Miner, Linux Foundation | |
 | 11:30 - 13:10 | Lunch on your own | | | |
-| 13:10 - 13:30 | Recent Arduino news: UnoQ and ArduinoCore-zephyr | 最近のArduino事情: UnoQ と ArduinoCore-zephyrについて | TOKITA Hiroshi |
-| 13:30 - 14:00 |  |  |  |
+| 13:10 - 13:30 |  |  |  |
+| 13:30 - 14:00 | Recent Arduino news: UnoQ and ArduinoCore-zephyr | 最近のArduino事情: UnoQ と ArduinoCore-zephyrについて | TOKITA Hiroshi |
 | 14:00 - 14:30 | Embedded World Report |  |  |
 | 14:30 - 15:00 | Networking | |  | |
 | 15:00 - 17:00 |  |  |  |
