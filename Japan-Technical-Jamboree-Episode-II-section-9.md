@@ -82,8 +82,9 @@ https://fj-uis.notion.site/Uvance-Innovation-Studio-21a9d1c6096b809b931acbf36a7e
 | 13:30 - 14:00 | Recent Arduino news: UnoQ and ArduinoCore-zephyr | 最近のArduino事情: UnoQ と ArduinoCore-zephyrについて | TOKITA Hiroshi |
 | 14:00 - 14:30 | Embedded World Report |  |  |
 | 14:30 - 15:00 | Networking | |  | |
-| 15:00 - 17:00 |  |  |  |
-
+| 15:00 - 16:30 |  |  |  | |
+| 16:00 - 16:30 | LT or Event Announce | ライトニングトーク、イベント告知 | Anyone 誰でも | |
+| 16:30 - 17:00 | Secret Talks (in-person only) | 何かあれば (現地のみ、録画なし) | Anyone 誰でも | |
 
 ## デモ展示/ Demo Showcase
 
