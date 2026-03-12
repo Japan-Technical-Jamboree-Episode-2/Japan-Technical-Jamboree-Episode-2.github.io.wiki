@@ -16,7 +16,7 @@ https://fj-uis.notion.site/Uvance-Innovation-Studio-21a9d1c6096b809b931acbf36a7e
 
 必要（現地参加の場合のみ）/Needed if you atttend in physical
 
-[https://japan-technical-jamboree-episode-2.connpass.com/event/361287/](https://japan-technical-jamboree-episode-2.connpass.com/event/361287/) から登録をお願いします。
+[https://japan-technical-jamboree-episode-2.connpass.com/event/382452/](https://japan-technical-jamboree-episode-2.connpass.com/event/382452/) から登録をお願いします。
 
 ## 会場までのアクセス/Access to the venue
 
