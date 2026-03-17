@@ -75,17 +75,15 @@ https://fj-uis.notion.site/Uvance-Innovation-Studio-21a9d1c6096b809b931acbf36a7e
 | Time (JST) | Title | Title-J |Presenter | Note |
 |---:|:---|:---|:---|-----|
 | 10:00 | Door Open | 開場 |  | |
-| 10:15 - 10:30 | Opening Remarks | | | |
-| 10:30 - 11:30 | Status of Embedded Linux | | Walt Miner, Linux Foundation | |
-| 11:30 - 13:10 | Lunch on your own | | | |
-| 13:10 - 13:30 | Draft CRA guidance for public consultation |　欧州委員会CRAガイダンス　最新情報  |　Tsukasa Yobo, Renesas  |
-| 13:30 - 14:00 | Recent Arduino news: UnoQ and ArduinoCore-zephyr | 最近のArduino事情: UnoQ と ArduinoCore-zephyrについて | TOKITA Hiroshi |
-| 14:00 - 14:30 | Embedded World Report |  |  |
-| 14:30 - 15:00 | Networking | |  | |
-| 15:00 - 15:30 | | [PyTorch] OSSコミッターが海外カンファレンスに飛び込んだ話  | 平森 将裕（三菱電機） ||
-| 15:30 - 16:00 | FOSDEM 2026 Report | FOSDEM 2026 参加レポート | Norio Kobota |
-| 16:00 - 16:30 | LT or Event Announce | ライトニングトーク、イベント告知 | Anyone 誰でも | |
-| 16:30 - 17:00 | Secret Talks (in-person only) | 何かあれば (現地のみ、録画なし) | Anyone 誰でも | |
+| 13:30 - 13:40 | Opening Remarks | | | |
+| 13:40 - 14:00 | Draft CRA guidance for public consultation |　欧州委員会CRAガイダンス　最新情報  |　Tsukasa Yobo, Renesas  |
+| 14:00 - 14:30 | Recent Arduino news: UnoQ and ArduinoCore-zephyr | 最近のArduino事情: UnoQ と ArduinoCore-zephyrについて | TOKITA Hiroshi |
+| 14:30 - 15:00 | Embedded World Report |  |  |
+| 15:00 - 15:30 | Networking | |  | |
+| 15:30 - 16:00 | | [PyTorch] OSSコミッターが海外カンファレンスに飛び込んだ話  | 平森 将裕（三菱電機） ||
+| 16:00 - 16:30 | FOSDEM 2026 Report | FOSDEM 2026 参加レポート | Norio Kobota |
+| 16:30 - 17:00 | LT or Event Announce | ライトニングトーク、イベント告知 | Anyone 誰でも | |
+| 17:00 - 17:30 | Secret Talks (in-person only) | 何かあれば (現地のみ、録画なし) | Anyone 誰でも | |
 | - 18:00 | Close | 完全撤退 | | |
 
 ## デモ展示/ Demo Showcase
