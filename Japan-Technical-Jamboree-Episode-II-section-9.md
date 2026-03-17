@@ -83,7 +83,7 @@ https://fj-uis.notion.site/Uvance-Innovation-Studio-21a9d1c6096b809b931acbf36a7e
 | 15:30 - 16:00 | | [PyTorch] OSSコミッターが海外カンファレンスに飛び込んだ話  | 平森 将裕（三菱電機） ||
 | 16:00 - 16:30 | FOSDEM 2026 Report | FOSDEM 2026 参加レポート | Norio Kobota |
 | 16:30 - 17:00 | LT or Event Announce | ライトニングトーク、イベント告知 | Anyone 誰でも | |
-| 17:00 - 17:30 | Secret Talks (in-person only) | 何かあれば (現地のみ、録画なし)　　➀ Linux Foundation Member Summit からトピック共有(Shortで) | Anyone 誰でも | |
+| 17:00 - 17:30 | Secret Talks (in-person only) | 何かあれば (現地のみ、録画なし)　　➀ Linux Foundation Member Summit からトピック共有(Shortで。Panasonic 加藤 慎介) | Anyone 誰でも | |
 | - 18:00 | Close | 完全撤退 | | |
 
 ## デモ展示/ Demo Showcase
