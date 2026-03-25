@@ -3,7 +3,7 @@
 
 ## 場所/Location
 
-ソニーシティ大崎
+ソニーシティ大崎 [(Googleマップ)](https://maps.app.goo.gl/1HL4ADX7iy98qVEE9)
 
 ## 参加費用/Attendee fee
 無料/Free
