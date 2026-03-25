@@ -37,7 +37,7 @@ T.B.D.
 | Time (JST) | Title | Title-J |Presenter | Note |
 |---:|:---|:---|:---|-----|
 | xx:xx | Door Open | 開場 |  | |
-| xx:xx - xx:xx | | | Tim Bird, Sony | Final Session |
+| 13:00 - 17:00 | | | Tim Bird, Sony | Final Session |
 | - xx:xx | Close | 完全撤退 | | |
 
 ## 懇親会/Dinner
