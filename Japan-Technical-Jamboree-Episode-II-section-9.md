@@ -81,7 +81,7 @@ https://fj-uis.notion.site/Uvance-Innovation-Studio-21a9d1c6096b809b931acbf36a7e
 | 14:20 - 14:50 | | [PyTorch] OSSコミッターが海外カンファレンスに飛び込んだ話  | 平森 将裕（三菱電機） | https://youtu.be/amz1zrzOpPw |
 | 14:50 - 15:20 | AGL Update & Embedded World Report |  | 石井宏幸（LF Japanエバンジェリスト） | https://youtu.be/Ylnk0FURVeI |
 | 15:20 - 15:40 | Networking | |  | |
-| 15:40 - 16:10 | FOSDEM 2026 Report | FOSDEM 2026 参加レポート | Norio Kobota | https://youtu.be/FPmhZadGKYM |
+| 15:40 - 16:10 | FOSDEM 2026 Report | FOSDEM 2026 参加レポート | Norio Kobota | https://youtu.be/FPmhZadGKYM <br> https://github.com/OpenChain-Project/OpenChain-JWG/blob/master/subgroups/sbom-sg/meetings/20260209/OpenChain-Japan-SBOM-SG-20260209.pdf |
 | 16:10 - 16:40 | LT or Event Announce | ライトニングトーク、イベント告知 | Anyone 誰でも | Zepyhr https://youtu.be/2h0D8LpIwVo <br> Linux Kernel LTS https://youtu.be/76h2PHGe4aA <br> EtherMAC https://youtu.be/XRgeq7mLLKw <br> Flatcar Container Linux https://youtu.be/A-EYDMuPAKo <br> |
 | 16:40 - 17:10 | Secret Talks (in-person only) | 何かあれば (現地のみ、録画なし)　　➀ Linux Foundation Member Summit からトピック共有(Shortで。Panasonic 加藤 慎介) | Anyone 誰でも | |
 | - 17:30 | Close | 完全撤退 | | |
