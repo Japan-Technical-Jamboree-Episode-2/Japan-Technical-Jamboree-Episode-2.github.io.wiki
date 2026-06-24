@@ -10,7 +10,8 @@
 
 ## 事前登録/Registration
 
-T.B.D.
+必要（現地参加の場合のみ）/Needed if you atttend in physical  
+[Microsoft Forms <https://forms.office.com/r/qnGmx6Ugwx>](https://forms.office.com/r/qnGmx6Ugwx) から登録をお願いします。
 
 ## 会場までのアクセス/Access to the venue
 
