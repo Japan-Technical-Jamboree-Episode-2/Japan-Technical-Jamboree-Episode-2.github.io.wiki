@@ -1,5 +1,5 @@
 ## 日時/Date
-2026/7/16 (木/Thur) PM
+2026/7/16 (木/Thur) 13:30-17:30
 
 ## 場所/Location
 
@@ -29,7 +29,9 @@ Microsoft Forms: [<https://forms.office.com/r/qnGmx6Ugwx>](https://forms.office.
 
 ## 配信/Web
 
-T.B.D.
+https://bit.ly/Jamboree10  
+
+<img alt="image" src="https://github.com/user-attachments/assets/f954ca1d-08a5-4fd2-af0f-9d80e0857279" width="25%" />
 
 ## Agenda
 
@@ -37,13 +39,13 @@ T.B.D.
 
 | Time (JST) | Title | Title-J |Presenter | Note |
 |---:|:---|:---|:---|-----|
-| xx:xx | Door Open | 開場 |  | |
-| 13:00 - 17:00 | | | Tim Bird, Sony | Final Session |
-| - xx:xx | Close | 完全撤退 | | |
+| 13:00 | Door Open | 開場 |  | |
+| 13:30 - 17:30 | | | Tim Bird, Sony | Final Session |
+| - 18:00 | Close | 完全撤退 | | |
 
 ## 懇親会/Dinner
 
-T.B.D.
+今回は現地募集します！
 
 ## イベントの紹介/Event introduction
 
