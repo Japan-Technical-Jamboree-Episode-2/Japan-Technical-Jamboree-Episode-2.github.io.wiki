@@ -35,7 +35,7 @@ https://bit.ly/Jamboree10
 
 ## Agenda
 
-※今回、その他発表の受付はしておりません。
+※今回、その他発表の受付はしておりません。/We are not accepting any other presentation proposals at this time.
 
 | Time (JST) | Title | Title-J |Presenter | Note |
 |---:|:---|:---|:---|-----|
@@ -45,7 +45,7 @@ https://bit.ly/Jamboree10
 | 16:00 - 17:30 | Lessons Learned in my Career with Embedded Systems, Linux and Open Source, and Where We are Now. | 組み込みシステム、Linux、オープンソースに携わってきたキャリアから得た教訓、そして現在の状況。 | Tim Bird, Sony | Final Session (Part 2) |
 | - 18:00 | Close | 完全撤退 | | |
 
-※休憩時間は多少前後する可能性があります。
+※休憩時間は多少前後する可能性があります。/Break times are subject to slight changes.
 
 ## 懇親会/Dinner
 
