@@ -39,9 +39,13 @@ https://bit.ly/Jamboree10
 
 | Time (JST) | Title | Title-J |Presenter | Note |
 |---:|:---|:---|:---|-----|
-| 13:00 | Door Open | 開場 |  | |
-| 13:30 - 17:30 | | | Tim Bird, Sony | Final Session |
+| 13:00 | Door Open | 開場 | | |
+| 13:30 - 15:30 | Principles of Open Source and Open Source Strategy | オープンソースの原則とオープンソース戦略 | Tim Bird, Sony | Final Session (Part 1) |
+| 15:30 - 16:00 | (Break) | (休憩) | | |
+| 16:00 - 17:30 | Lessons Learned in my Career with Embedded Systems, Linux and Open Source, and Where We are Now. | 組み込みシステム、Linux、オープンソースに携わってきたキャリアから得た教訓、そして現在の状況。 | Tim Bird, Sony | Final Session (Part 2) |
 | - 18:00 | Close | 完全撤退 | | |
+
+※休憩時間は多少前後する可能性があります。
 
 ## 懇親会/Dinner
 
