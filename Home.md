@@ -21,4 +21,4 @@
 
 * [Japan Technical Jamboree Episode II section 10](https://github.com/Japan-Technical-Jamboree-Episode-2/Japan-Technical-Jamboree-Episode-2.github.io/wiki/Japan-Technical-Jamboree-Episode-II-section-10)
 
-* [Japan Technical Jamboree Episode II section 11](https://github.com/Japan-Technical-Jamboree-Episode-2/Japan-Technical-Jamboree-Episode-2.github.io/wiki/Japan-Technical-Jamboree-Episode-II-section-11)
+* [Japan Technical Jamboree Episode II section 11](https://github.com/Japan-Technical-Jamboree-Episode-2/Japan-Technical-Jamboree-Episode-2.github.io/wiki/11:-Japan-Technical-Jamboree-Episode-II-section-11)
