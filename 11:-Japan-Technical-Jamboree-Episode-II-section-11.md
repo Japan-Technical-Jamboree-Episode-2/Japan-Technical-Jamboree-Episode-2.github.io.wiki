@@ -64,6 +64,13 @@ https://japan-technical-jamboree-episode-2.connpass.com/event/405088/ から登�
 
 ## Agenda
 
+| Time (JST) | Title | Title-J |Presenter | Note |
+|---:|:---|:---|:---|-----|
+| 13:00 | Door Open | 開場 | | |
+| 13:15 - 15:30 |  |  |  |  |
+| 15:30 - 16:00 | (Break) | (休憩) | | |
+| 16:00 - 17:30 |  |  |  |  |
+| - 18:00 | Close | 完全撤退 | | |
 
 ## 懇親会/Dinner
 
