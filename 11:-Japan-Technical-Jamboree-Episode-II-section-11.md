@@ -63,7 +63,8 @@ https://japan-technical-jamboree-episode-2.connpass.com/event/405088/ から登�
 ## 配信/Web
 
 https://bit.ly/JTJamboree11
-<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/a24eda55-1c9a-4650-a10d-d203d6c9164a" \>
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/f1edfe18-48e2-4fd9-84ea-9f325caca4ab" />
+
 
 ## Agenda
 
